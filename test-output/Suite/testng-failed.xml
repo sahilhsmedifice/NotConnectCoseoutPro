@@ -7,12 +7,27 @@
   </listeners>
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="CloseoutPro.NotConnect.SettingTest">
+      <class name="AutodeskClassesTest.AutodeskWarrantyTest">
         <methods>
-          <include name="deleteCloseoutType"/>
-          <include name="upadteCloseoutType"/>
+          <include name="Autodesk_SuspendWarrantyTicket"/>
+          <include name="Autodesk_ResumeWarrantyTicket"/>
         </methods>
-      </class> <!-- CloseoutPro.NotConnect.SettingTest -->
+      </class> <!-- AutodeskClassesTest.AutodeskWarrantyTest -->
+      <class name="NotConnectClassesTest.CloseoutTest">
+        <methods>
+          <include name="RejectCloseoutItem"/>
+          <include name="ApproveCloseoutItem"/>
+          <include name="AddComments"/>
+        </methods>
+      </class> <!-- NotConnectClassesTest.CloseoutTest -->
+      <class name="AutodeskClassesTest.Autodesk_SpecificationTest">
+        <methods>
+          <include name="Autodesk_AddSpecification"/>
+          <include name="Autodesk_UploadSpecification"/>
+          <include name="Autodesk_DeleteSpecification"/>
+          <include name="Autodesk_EditSpecification"/>
+        </methods>
+      </class> <!-- AutodeskClassesTest.Autodesk_SpecificationTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

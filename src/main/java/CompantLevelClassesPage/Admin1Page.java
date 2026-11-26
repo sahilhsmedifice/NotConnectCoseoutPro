@@ -20,7 +20,7 @@ public class Admin1Page {
 	}
 	
 	
-	By backadmin = By.xpath("//span[.='Admin']");
+	By backadmin = By.xpath("//a[.='Admin']");
 	
 	public void BackToAdmin() {
 		driver.findElement(backadmin).click();

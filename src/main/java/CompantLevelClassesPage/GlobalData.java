@@ -140,8 +140,8 @@ public static WebDriver driver;
 			 Robot robot = new Robot();
 			 robot.delay(7000);
 
-			 // copy file path
-			 StringSelection file = new StringSelection("C:\\File Types\\blank pdf.pdf");
+			 // copy file path            "C:\Testing Data\blank pdf.pdf"
+			 StringSelection file = new StringSelection("C:\\Testing Data\\blank pdf.pdf");
 			 Toolkit.getDefaultToolkit().getSystemClipboard().setContents(file, null);
 
 			 // CTRL + V (paste)
@@ -159,11 +159,39 @@ public static WebDriver driver;
 			 robot.keyRelease(KeyEvent.VK_ENTER);
 			 
 			 Thread.sleep(5000);
-		
-		 
+				 
 		
 		
 	}
+	
+	
+	
+	
+
+
+
+//public void uploadFile() throws Exception {
+//
+//    Process process = Runtime.getRuntime().exec(
+//        "C:\\Users\\Laptop\\Documents\\UploadFile.exe"
+//    );
+//
+//    int exitCode = process.waitFor();
+//
+//    System.out.println("AutoIt Exit Code: " + exitCode);
+//
+//    if (exitCode != 0) {
+//        throw new RuntimeException("AutoIt file selection failed");
+//    }
+//
+//   
+//}
+
+
+ 
+	
+	
+	
 	
 	
 	
@@ -175,11 +203,7 @@ public static WebDriver driver;
 	
 	
 	 
-	
-
-	
-	
-	
+	 
 	
 	
 	

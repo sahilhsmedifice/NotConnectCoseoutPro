@@ -181,6 +181,12 @@ public class PlannerTest extends GlobalData{
 			Assert.assertEquals(actualText6, "Delete Task");			   
 		   			 
 		   		   
+			
+			Thread.sleep(5000);	
+			driver.close();
+			
+			
+			
 	}
 	
 	

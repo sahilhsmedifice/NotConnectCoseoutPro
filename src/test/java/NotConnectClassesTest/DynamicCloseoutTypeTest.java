@@ -1,6 +1,5 @@
 package NotConnectClassesTest;
 
-import java.awt.AWTException;
 import java.time.Duration;
 import java.util.List;
 
@@ -32,10 +31,14 @@ public class DynamicCloseoutTypeTest extends GlobalData{
 		 
 		add.gotoCloseoutSetting();
 		
-		Thread.sleep(3000);
+		Thread.sleep(5000);
 		 add.addCloseoutType("DynamicTypeAutomation");
-		 Thread.sleep(3000);
+		 Thread.sleep(5000);
+		 ((JavascriptExecutor) driver).executeScript("document.body.style.zoom='75%'");
+		 Thread.sleep(5000);
 		 add.gotoDynamicCloseoutType();
+		 
+		 Thread.sleep(8000);
 				
 		add.enterNameWithSpec("Closeout Item- DynamicType Automation");			
 	    add.enterLocationAndDescription("Test Loaction", "Test description"); 
@@ -48,7 +51,7 @@ public class DynamicCloseoutTypeTest extends GlobalData{
     
 	
     @Test    (priority = 2)
-	public void ApproveCloseoutItem_DynamicType() throws InterruptedException, AWTException {
+	public void ApproveCloseoutItem_DynamicType() throws Exception {
 		 
     	DynamicCloseoutTypePage status = new DynamicCloseoutTypePage(driver);  
 		 				
@@ -81,8 +84,11 @@ public class DynamicCloseoutTypeTest extends GlobalData{
 		Thread.sleep(3000);
 		chooseFiles.click();						
 			
-	    driver.findElement(By.xpath("//button[.='Choose Files']")).click();
+		Thread.sleep(2000);
+	 
 	    UploadFileRobot();
+//		uploadFile();    
+	    
 			    		     
 	 WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
  
@@ -160,15 +166,20 @@ public class DynamicCloseoutTypeTest extends GlobalData{
 
 	    editBtn.click();
 	    
+	    Thread.sleep(2000);    
 	    
-		edit.enterItemAndDescription("Closeout Item- DynamicType Automation - Updated", "Description Testing ");			
-		Thread.sleep(1000);				    
-	    		    
-		System.out.println(driver.findElement(By.cssSelector(".swal2-title")).getText());			
-		String actualText2 = getTooltipValidation();
-		Assert.assertEquals(actualText2, "Closeout Item Updated Successfully.");
-			  					
+		edit.enterItemAndDescription("Closeout Item- DynamicType Automation - Updated", "Description Testing ");
+		
+
+		Thread.sleep(30000);				    		 		
+		String actualText2 = driver.findElement(By.xpath("//h4[@class='title']")).getText();				
+		System.out.println(actualText2);			
+		Assert.assertEquals(actualText2, "Closeout Item- DynamicType Automation - Updated");			  					
 		Thread.sleep(5000);
+		
+		
+		
+		
 	}
 	
 	
@@ -192,36 +203,36 @@ public class DynamicCloseoutTypeTest extends GlobalData{
 		    deletebtn.click();
 		    			  
 		  delete.deleteCloseout();
-		  Thread.sleep(5000);
+		  Thread.sleep(3000);
 		
-		   
+		  driver.navigate().refresh();
+		  Thread.sleep(10000);
+		  
+		  
+		  delete.gotoCloseoutSetting();		  
+		  Thread.sleep(3000);		  
+		  delete.deleteCloseoutType();
+		  
+		  
+		  
+		  
+			Thread.sleep(5000);	
+			driver.close();
+		  
 		
 	}
 	
 		
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
+	 
 	
 	
 	
 
 }
+
+
+
+
+
+
+

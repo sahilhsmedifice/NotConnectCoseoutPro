@@ -150,7 +150,14 @@ public class AssetsPage {
 	 
 	 
 	
-	
+	 By clickdelete = By.xpath("(//button[@class='btn btn-secondary btn-sm ng-star-inserted'])[3]");	
+	 By yesdelete = By.xpath("//button[.='Yes, delete it!']");
+	 
+		public void DeleteAsset() throws InterruptedException {
+			driver.findElement(clickdelete).click();
+			Thread.sleep(2000);
+			driver.findElement(yesdelete).click();
+		}
 	
 	
 	

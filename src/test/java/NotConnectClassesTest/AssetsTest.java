@@ -32,9 +32,7 @@ public class AssetsTest extends GlobalData {
 		
 	    Thread.sleep(1000);
 		add.clickCreateAsset();
-    	
-    	
-    	
+    	 	
     	
     }  
     
@@ -42,7 +40,7 @@ public class AssetsTest extends GlobalData {
 	 
 	
 	
-	@Test (priority = 3)
+	@Test (priority = 2)
 	public void editAsset() throws InterruptedException {
 		
 		AssetsPage edit = new AssetsPage(driver);
@@ -57,9 +55,7 @@ public class AssetsTest extends GlobalData {
 		System.out.println(edit.getAssetName());
 		String actualText = edit.getAssetName();		   
 	    Assert.assertEquals(actualText, "AUTOMATIONASSET1 UPDATED"); 
-		 
-	    Thread.sleep(1000);
-	    driver.close();
+	 
 		
 	}
 	
@@ -67,14 +63,15 @@ public class AssetsTest extends GlobalData {
 	
 	
 	
-//	@Test (priority = 4)
-//	public void deleteAsset() throws InterruptedException {
-//		
-//		AssetsPage delete = new AssetsPage(driver);
-//	
-//	
-//	
-//	}
+	@Test (priority = 3)
+	public void deleteAsset() throws InterruptedException {
+		
+		AssetsPage delete = new AssetsPage(driver);
+	
+		delete.DeleteAsset();
+	
+	
+	}
 	
 	
 	

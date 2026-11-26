@@ -56,6 +56,125 @@ public class UserDirectoryPage {
     public List<WebElement> getUsersList() {
         return driver.findElements(userList);
     }
+         
+    
+    // search user 
+    
+    
+    By searchfiels = By.xpath("//input[@placeholder='Search User']");
+    
+    public void enterUserName(String searchusername) {
+    	driver.findElement(searchfiels).sendKeys(searchusername);
+    }
+    
+    
+    
+    // Filter 
+    
+    
+    public List<WebElement> getMemberRoles() {
+        return driver.findElements(
+            By.xpath("//tr[@class='user-row ng-star-inserted']/td[2]")
+        );
+    }
+    
+    
+    
+  By openfilter  = By.xpath("//button[.=' Filter ']");
+    
+    public void OpenFilter() {
+    	driver.findElement(openfilter).click();
+    }
+        
+    
+    By clickadmin  = By.xpath("//label[.='Admin']");  
+    By clickapply  = By.xpath("//button[.=' Apply Filter ']");
+    
+    public void ApplyAdminFilter() throws InterruptedException {
+    	driver.findElement(clickadmin).click();
+    	driver.findElement(clickapply).click();
+    	Thread.sleep(5000);
+    }
+    
+    
+    By clickmanager  = By.xpath("//label[.='Manager']"); 
+    public void ApplyManagerFilter() throws InterruptedException {
+    	driver.findElement(clickmanager).click();   
+    	driver.findElement(clickapply).click();
+    	Thread.sleep(5000);
+    }
+    
+    
+    By clickwarrantyadmin = By.xpath("//label[.='Warranty Admin']"); 
+    public void ApplyWarrantyAdminFilter() throws InterruptedException {
+    	driver.findElement(clickwarrantyadmin).click();   
+    	driver.findElement(clickapply).click();
+    	Thread.sleep(5000);
+    }
+    
+    
+    
+    By clickuser = By.xpath("//label[.='User']"); 
+    public void ApplyUserFilter() throws InterruptedException {
+    	driver.findElement(clickuser).click();   
+    	driver.findElement(clickapply).click();
+    	Thread.sleep(5000);
+    }
+    
+    
+    By clickreadonly = By.xpath("//label[.='Read-Only']"); 
+    public void ApplyReadOnlyFilter() throws InterruptedException {
+    	driver.findElement(clickreadonly).click();   
+    	driver.findElement(clickapply).click();
+    	Thread.sleep(5000);
+    }
+    
+    
+    
+    
+    
+    
+    
+    // Reinvite User - user list
+    
+   By reinvitebtn = By.xpath("//button[.=' Re-Invite ']");
+   By yesresend = By.xpath("//button[.='Yes, resend']");
+   
+   
+   public void ResendInvite1() throws InterruptedException {
+       driver.findElement(reinvitebtn).click();
+       Thread.sleep(2000);
+       driver.findElement(yesresend).click();
+   }
+    
+    
+    
+   // Reinvite User - view user detail
+    
+    By viewbtn = By.xpath("//button[@title='View']");
+    By resendinvite = By.xpath("//button[.=' Resend Invite ']");
+    
+    public void ResendInvite2() throws InterruptedException {
+        driver.findElement(viewbtn).click();
+        Thread.sleep(2000);
+        driver.findElement(resendinvite).click();
+        Thread.sleep(2000);
+        driver.findElement(yesresend).click();
+        
+    }
+    
+    
+    
+    
+    By userststus = By.xpath("//span[@class='badge-status badge-inactive']");
+    
+    public String UserStatus() {
+    	return driver.findElement(userststus).getText();
+    }
+    
+    
+     
+    
     
     
   // Edit User

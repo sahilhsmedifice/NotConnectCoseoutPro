@@ -23,12 +23,100 @@ public class CloseoutPage {
 
 	
 	
+	
+	
+	/////////////
+	
+//	Import Closeout, bulk Actions
+	
+	
+	By closeout = By.id("menu5");
+	public void gotoCloseoutTab() {
+		driver.findElement(closeout).click();
+	//	driver.findElement(expand).click();
+	}
+	
+	By expand = By.cssSelector(".pi.pi-angle-down");
+	By reimport = By.xpath("(//a[@target='undefined'])[2]");
+	
+	public void openImportModal() {
+		driver.findElement(expand).click();
+//		driver.findElement(expand).click();
+		driver.findElement(reimport).click();
+	}
+	
+	By importfile = By.cssSelector("ngx-dropzone input[type='file']");
+//	By importfile2 = By.cssSelector(".import-dropzone input[type='file']");
+	
+	  
+	
+	public void importCloseoutExcel() {
+		driver.findElement(importfile).sendKeys("C:\\Testing Data\\closeout_sample - NotConnect_Automation_Project.xlsx");
+	}
+	 
+	 
+	
+	 By uploadfile = By.xpath("//button[.=' Import Data ']");
+	 
+	 public void clickUploadFile() {
+			driver.findElement(uploadfile).click();
+			 
+		}
+	
+	
+	
+	 
+
+	By expandtype = By.xpath("(//span[.='Select type'])[1]");
+	By selectom = By.xpath("//div[.=' O & M Manuals ']");
+	 
+	 public void selectOmManual() {
+			driver.findElement(expandtype).click();		 
+			driver.findElement(selectom).click();	
+		}
+	
+	 
+	 By selectas = By.xpath("//div[.=' As-Builts ']");
+	 
+	 public void selectAsBuild() {
+			driver.findElement(expandtype).click();		 
+			driver.findElement(selectas).click();	
+		}
+	
+	 
+	 
+	 By update = By.xpath("//button[.=' Update ']");
+	 public void uploadCloseout() {
+			driver.findElement(update).click();		 			 
+		}
+	 
+	
+	
+	
+	
+	
+	
+	///////
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	// closeout locaters add
 
-	By closeout = By.id("menu5");
+	By closeoutA = By.id("menu5");
 		
 	public void clickCloseout() {	
-	driver.findElement(closeout).click();
+	driver.findElement(closeoutA).click();
 		
 	}
 	

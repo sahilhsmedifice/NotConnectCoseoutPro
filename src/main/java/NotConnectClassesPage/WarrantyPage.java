@@ -17,11 +17,20 @@ public class WarrantyPage {
     WebDriver driver;
     WebDriverWait wait;
 
+    
+    
+    
+    
     // Constructor
     public WarrantyPage(WebDriver driver) {
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
+    
+    
+    
+    // Navigate warranty and select warranty duration 
+    
 
     // ====== LOCATORS ======
     public By Warrantticket = By.id("link8");
@@ -37,6 +46,111 @@ public class WarrantyPage {
     	 driver.findElement(submit).click();
     }
     
+    
+    
+    
+    
+    // warranty Template
+    
+    By expndworkflow = By.xpath("//div[@title='Export Log/Workflow Template']");
+    By workflowtemplate = By.xpath("//span[.='Workflow Template']");
+    
+    public void gotoWorkflowTemplate() {
+    	driver.findElement(expndworkflow).click();
+    	driver.findElement(workflowtemplate).click();
+
+    }
+    
+    
+    By addtemplate = By.xpath("//span[.='Add Template']");
+    By tempname = By.id("tempname");
+    By expandcomptemp = By.xpath("(//span[.=' Select Company or Trade '])[1]");
+    By expandcompanies = By.xpath("//span[@title='Companies']");
+    By selecthsm = By.xpath("//span[@title='HSM Contech']");   
+    By expandname = By.xpath("(//span[.='Select Name'])[1]");
+    By selectsahil = By.xpath("(//span[.='Sahil Chauhan'])[3]");   
+    By days = By.xpath("//input[@type='number']");
+    By clicksave1 = By.xpath("(//button[.='SAVE'])[1]");
+    
+    
+     
+    public void addWaaarntyTemplate(String TemplateNamme, String Days) throws InterruptedException {
+    	
+    	Thread.sleep(1000);
+    	driver.findElement(addtemplate).click();
+    	Thread.sleep(1000);
+    	driver.findElement(tempname).sendKeys(TemplateNamme);
+    	Thread.sleep(1000);
+    	driver.findElement(expandcomptemp).click();
+    	Thread.sleep(1000);
+    	driver.findElement(expandcompanies).click();
+    	Thread.sleep(1000);
+    	driver.findElement(selecthsm).click();
+    	Thread.sleep(1000);
+    	driver.findElement(expandname).click();
+    	Thread.sleep(1000);
+    	driver.findElement(selectsahil).click();
+    	Thread.sleep(1000);
+    	driver.findElement(days).sendKeys(Days);
+    	driver.findElement(clicksave1).click();
+    	    	
+    }
+    
+    
+    
+    
+    By editbtn = By.xpath("//a[@class='edit-btn-icon ng-star-inserted']");
+    By editTempname = By.xpath("(//input[@id='tempname'])[2]");
+    By editdays = By.xpath("//input[@name='duration']");
+    By clicksave2 = By.xpath("(//button[.='SAVE'])[2]");
+    
+    public void editTemplate(String EditTemplateName, String EditDays) throws InterruptedException {
+    	
+    	Thread.sleep(1000);
+    	driver.findElement(editbtn).click();
+    	Thread.sleep(3000);
+    	driver.findElement(editTempname).clear();
+    	driver.findElement(editTempname).sendKeys(EditTemplateName);
+    	Thread.sleep(1000);
+    	driver.findElement(editdays).clear();
+    	driver.findElement(editdays).sendKeys(EditDays);
+    	driver.findElement(clicksave2).click();
+    	
+    	
+    	
+    }
+    
+    
+    
+    
+    
+    By deletetempbtn = By.xpath("//a[@class='delete-btn-icon ng-star-inserted']");
+    By yesdeletetemp = By.xpath("//button[.='Yes, delete it!']");
+    
+    public void deletetemplate() {
+    	driver.findElement(deletetempbtn).click();
+    	driver.findElement(yesdeletetemp).click();
+    	
+    }
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    ///////////////////////
+    
+    // Create Warranty
     
     public By craetewarranty = By.xpath("//span[.='Create']");
 
@@ -319,9 +433,7 @@ public class WarrantyPage {
    }
    
    
-   
-   
-   
+    
    
    
    
@@ -347,19 +459,101 @@ public class WarrantyPage {
    By yesdelete2 = By.xpath("//button[.='Yes, Delete it!']");
    
    
-   public void permanentDeleteWarranty() {
+   public void permanentDeleteWarranty() throws InterruptedException {
 	   driver.findElement(pdelete).click();
 	   driver.findElement(yesdelete2).click();
+	   Thread.sleep(2000);
    }
    
+   By alltab = By.xpath("//label[.='All']");
+   
+   public void gotoAllTab() throws InterruptedException {
+	   driver.findElement(alltab).click();
+	   Thread.sleep(2000);
+    }
    
    
    
    
+   //////////////////////////////////////////////////////////////////////////
    
    
    
-    
+//   By warranty = By.id("menu8");
+//	
+//	public void gotoWarranty() {
+//		driver.findElement(warranty).click();
+//	}
+	
+	
+	By importwarranty = By.xpath("//span[.='IMPORT']");
+	
+	public void clickImport() {
+		driver.findElement(importwarranty).click();
+	}
+	
+	
+	By importfile = By.cssSelector("ngx-dropzone input[type='file']");
+	public void importCloseoutExcel() {
+		driver.findElement(importfile).sendKeys("C:\\Testing Data\\warranty_sample - BSW_THH_AI_Renovation.xlsx");
+	}
+	 
+
+   By importbtn = By.xpath("//button[.=' Import Data ']");
+	
+	public void clickImportBtn() {
+		driver.findElement(importbtn).click();
+   
+	}
+   
+   
+   
+   
+   // close bulk
+   
+
+   By bulkclosebtn = By.xpath("//li[contains(@ngbtooltip,'Close')]");
+   By bulkclosecomment = By.id("closedComment");
+   By bulkclosewarrantybtn = By.xpath("//button[.=' CLOSE WARRANTY ']");
+   
+   
+	public void  bulkClosewarranty(String bulkClosedWarranties) {
+		driver.findElement(bulkclosebtn).click();
+		driver.findElement(bulkclosecomment).sendKeys(bulkClosedWarranties);
+		driver.findElement(bulkclosewarrantybtn).click();
+	}
+   
+   
+   
+//	driver.findElement(By.xpath("//li[@ngbtooltip='Delete']")).click();	   
+//	driver.findElement(By.xpath("//button[.='Yes, delete it!']")).click();
+   
+	
+	// bulk delete and permanent delete
+	
+   By bulkwarrdelete = By.xpath("//li[@ngbtooltip='Delete']");
+   By bulkwarryesdelete = By.xpath("//button[.='Yes, delete it!']");
+   
+   
+   public void bulkdeletewarranties() {
+	    driver.findElement(bulkwarrdelete).click();
+		driver.findElement(bulkwarryesdelete).click();
+  
+	}
+   
+   
+//   driver.findElement(By.xpath("//li[@ngbtooltip='Delete']")).click();	   
+//	driver.findElement(By.xpath("//button[.='Yes, Delete it!']")).click();	
+   
+   By bulkpwarrdelete = By.xpath("//li[@ngbtooltip='Delete']");
+   By bulkpwarryesdelete = By.xpath("//button[.='Yes, Delete it!']");
+   
+   
+   public void bulkpermanentdeletewarranties() {
+	    driver.findElement(bulkpwarrdelete).click();
+		driver.findElement(bulkpwarryesdelete).click();
+  
+	}
     
     
     

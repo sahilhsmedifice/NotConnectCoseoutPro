@@ -142,6 +142,14 @@ public class AutodeskValidateSyncDataTest extends GlobalData {
 	    Thread.sleep(5000);
 
 	    driver.findElement(By.cssSelector(".fa.fa-times-circle")).click();
+	    
+	    
+	    
+	    
+	    
+		Thread.sleep(10000);	
+		driver.close();
+	    
 	}
 	 
 	

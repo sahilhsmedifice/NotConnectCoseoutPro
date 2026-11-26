@@ -3,12 +3,22 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="CloseoutPro.NotConnect.AssetsTest">
+      <class name="CompanyLevelClassesTest.UserDirectoryTest">
         <methods>
-          <include name="createAsset"/>
-          <include name="editAsset"/>
+          <include name="SearchUser"/>
+          <include name="InviteUser_UsersListTab"/>
+          <include name="deleteUser"/>
+          <include name="UserStatus_Invited"/>
+          <include name="TotalUserCount"/>
+          <include name="editUser"/>
+          <include name="UserMemberFilter"/>
+          <include name="AdminMemberFilter"/>
+          <include name="ManagerMemberFilter"/>
+          <include name="InviteUser_ViewDetailPanel"/>
+          <include name="ReadOnlyMemberFilter"/>
+          <include name="WarrantyAdminMemberFilter"/>
         </methods>
-      </class> <!-- CloseoutPro.NotConnect.AssetsTest -->
+      </class> <!-- CompanyLevelClassesTest.UserDirectoryTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

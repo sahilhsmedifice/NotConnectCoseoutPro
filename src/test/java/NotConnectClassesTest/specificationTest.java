@@ -29,15 +29,11 @@ public class specificationTest extends GlobalData {
 	        specificationPage add = new specificationPage(driver);	    	
 	    	add.addSpecification("1234", "Test Spec");	
 	         
-	      	System.out.println(getTooltipValidation());
-	    	
-	    	
+	    	Thread.sleep(500);	
+	      	System.out.println(getTooltipValidation());	    		    	
 	      	String actualText1 =  getTooltipValidation();
 			Assert.assertEquals(actualText1, "Specification added successfully");
-	      	
-	      	
-	      	
-	      	
+	      	 	      	
 	    	
 	   }
 	  
@@ -100,21 +96,16 @@ public class specificationTest extends GlobalData {
 	  	
 	    	specificationPage upload = new specificationPage(driver);	
 	    	    	
-	    Thread.sleep(5000);	
-	    	    	
-	    upload.addSpecification("1234", "Test Spec");	
-	    
-	    Thread.sleep(3000);
-	    	    
+	    Thread.sleep(5000);		    	    	
+	    upload.addSpecification("1234", "Test Spec");	    
+	    Thread.sleep(3000);    	    
 	    upload.uploadspec();	    		    	     	
-        Thread.sleep(2000);			
-        
-        driver.findElement(By.cssSelector("ngx-dropzone input[type='file']")).sendKeys("C:\\File Types\\blank pdf.pdf");        
-       	    	    
+        Thread.sleep(2000);			   
+        driver.findElement(By.cssSelector("ngx-dropzone input[type='file']")).sendKeys("C:\\File Types\\blank pdf.pdf");             	    	    
 		upload.clickSave();
 		
-		System.out.println(getTooltipValidation());
-		
+		Thread.sleep(500);
+		System.out.println(getTooltipValidation());		
 		String actualText4 =  getTooltipValidation();
 		Assert.assertEquals(actualText4, "File uploaded successfully");
 		

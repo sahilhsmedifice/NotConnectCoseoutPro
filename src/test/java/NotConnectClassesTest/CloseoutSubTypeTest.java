@@ -1,6 +1,5 @@
 package NotConnectClassesTest;
 
-import java.awt.AWTException;
 import java.time.Duration;
 import java.util.List;
 
@@ -28,10 +27,12 @@ public class CloseoutSubTypeTest extends GlobalData{
         selectProject();        
               
         CloseoutSubTypePage add = new CloseoutSubTypePage(driver);     
-		Thread.sleep(5000);
+		Thread.sleep(8000);
 		 
-	    add.clickCloseout();	   
+	    add.clickCloseout();
+	    Thread.sleep(4000);
 	    add.gotoOmManual();		
+	    Thread.sleep(4000);
 		add.enterNameWithSpec("Closeout Item- OmMAnual Automation");
 		
 		add.enterLocationAndDescription("Test Loaction", "Test description"); 
@@ -40,30 +41,12 @@ public class CloseoutSubTypeTest extends GlobalData{
 	
 	
 	
-	 
-    
-    // validate location, contractor status 
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
+	  
     
     
 		
     @Test    (priority = 2)
-	public void ApproveCloseoutItem_CloseoutSubType() throws InterruptedException, AWTException {
+	public void ApproveCloseoutItem_CloseoutSubType() throws Exception {
 		 
     	 CloseoutSubTypePage status = new CloseoutSubTypePage(driver);  
 		 				
@@ -96,8 +79,10 @@ public class CloseoutSubTypeTest extends GlobalData{
 		Thread.sleep(3000);
 		chooseFiles.click();						
 			
-	    driver.findElement(By.xpath("//button[.='Choose Files']")).click();
+		Thread.sleep(3000);
+		
 	    UploadFileRobot();
+//	    uploadFile();
 			    		     
 	 WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
  
@@ -176,14 +161,16 @@ public class CloseoutSubTypeTest extends GlobalData{
 	    editBtn.click();
 	    
 	    
-		edit.enterItemAndDescription("Closeout Item- OmMAnual Automation - Updated", "Description Testing ");			
-		Thread.sleep(1000);				    
-	    		    
-		System.out.println(driver.findElement(By.cssSelector(".swal2-title")).getText());			
-		String actualText2 = getTooltipValidation();
-		Assert.assertEquals(actualText2, "Closeout Item Updated Successfully.");
-			  					
+		edit.enterItemAndDescription("Closeout Item- OmMAnual Automation - Updated", "Description Testing ");				 
+		
+		Thread.sleep(30000);				    		 		
+		String actualText2 = driver.findElement(By.xpath("//h4[@class='title']")).getText();				
+		System.out.println(actualText2);			
+		Assert.assertEquals(actualText2, "Closeout Item- OmMAnual Automation - Updated");			  					
 		Thread.sleep(5000);
+		
+		
+		
 	}
 	
 	
@@ -207,9 +194,11 @@ public class CloseoutSubTypeTest extends GlobalData{
 		    deletebtn.click();
 		    			  
 		  delete.deleteCloseout();
-		  Thread.sleep(5000);
 		
-		   
+		  
+		  
+		  Thread.sleep(5000);		 
+		  driver.close();
 		
 	}
 	

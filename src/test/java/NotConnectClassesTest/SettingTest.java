@@ -47,6 +47,8 @@ public class SettingTest extends GlobalData{
 	    public void upadteCloseoutType() throws InterruptedException {
 		 
 		 SettingPage update = new SettingPage(driver);
+		 Thread.sleep(10000);
+		 update.ScrollBottom();
 		 Thread.sleep(3000);
 		 update.updateCloseoutType("CloseoutTypeAutomationUpdated");
 		  
@@ -57,6 +59,8 @@ public class SettingTest extends GlobalData{
 	    public void deleteCloseoutType() throws InterruptedException {
 	 
 		 SettingPage delete = new SettingPage(driver);
+		 Thread.sleep(10000);
+		 delete.ScrollBottom();
 		 Thread.sleep(3000);
 		 delete.deleteCloseoutType();
 		 
@@ -109,7 +113,7 @@ public class SettingTest extends GlobalData{
 		 deletephase.deletePhase();
 		 
 		 
-		 Thread.sleep(2000);
+		 Thread.sleep(3000);
 		  driver.close();
 		  
 		  

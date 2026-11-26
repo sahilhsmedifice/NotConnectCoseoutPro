@@ -127,7 +127,7 @@ public class ProjectsTest extends GlobalData {
 		String restorevalidate = restore.getRestoreValidation();
 		Assert.assertEquals(restorevalidate, "Restore!");
         
-		Thread.sleep(2000);
+		Thread.sleep(3000);
 		  driver.close(); 
         
         

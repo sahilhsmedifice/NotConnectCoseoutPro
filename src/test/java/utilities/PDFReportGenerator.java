@@ -80,7 +80,7 @@ Document document =
 
 document.add(
         new Paragraph(
-        "CloseoutPro - Not Connected Project Automation Test Execution Report"
+        "CloseoutPro - Not Connected Project & Autodesk Project Automation Test Execution Report"
         )
         .setBold()
 );

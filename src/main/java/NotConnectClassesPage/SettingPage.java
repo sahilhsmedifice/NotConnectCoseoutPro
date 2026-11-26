@@ -1,7 +1,9 @@
 package NotConnectClassesPage;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 
 public class SettingPage {
 
@@ -47,6 +49,27 @@ public class SettingPage {
 	
 	
 	// update type
+	
+	
+	
+	public void ScrollBottom() {
+		WebElement section = driver.findElement(
+			    By.xpath("//div[contains(@class,'table-responsive')]")
+			);
+
+			JavascriptExecutor js = (JavascriptExecutor) driver;
+			js.executeScript("arguments[0].scrollTop = arguments[0].scrollHeight;", section);
+		 
+	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
 	
 	By updatebtn = By.cssSelector(".fa.fa-pencil.text-primary");
 	By updatefield = By.xpath("//input[@formcontrolname='title']");

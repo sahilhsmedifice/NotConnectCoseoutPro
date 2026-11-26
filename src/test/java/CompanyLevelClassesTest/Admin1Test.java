@@ -21,9 +21,12 @@ public class Admin1Test extends GlobalData{
 		ProfileDropdown();		 
 		Admin1Page create = new Admin1Page(driver);	
 		 
+		Thread.sleep(2000);		
 		create.gotoAdmin();
+		Thread.sleep(2000);		
 		ProfileDropdown();		
 		create.gotoWarrantyTicketSetting();	 
+		Thread.sleep(2000);		
 		create.createWarrantyCustomField("automation - warranty custom field");
 		
 		
@@ -65,7 +68,7 @@ public class Admin1Test extends GlobalData{
 	 
 	   Thread.sleep(800);
 	    System.out.println(getTooltipValidation());		 		 	 
-		String actualText3 =  getTooltipValidation();
+//		String actualText3 =  getTooltipValidation();
 //		Assert.assertEquals(actualText3, "Warranty Custom Field deleted successfully.");  
 		Thread.sleep(8000);	
 		delete.BackToAdmin();
@@ -208,8 +211,8 @@ public class Admin1Test extends GlobalData{
 		delete.deletecloseoutnotification();		
 		 
 		
-		
-		
+		Thread.sleep(5000);	
+		driver.close();
 		  
 	}
 	

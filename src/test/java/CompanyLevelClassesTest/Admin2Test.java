@@ -23,16 +23,21 @@ public class Admin2Test extends GlobalData{
 		
 		Admin2Page create = new Admin2Page(driver);
 		
-		
+		Thread.sleep(2000);
 		create.gotoAdmin();
 		ProfileDropdown();
      	
 		JavascriptExecutor js1 = (JavascriptExecutor) driver;
         js1.executeScript("document.body.style.zoom='90%'");
 		
-		create.gotoAssetTicketSetting();		
+        Thread.sleep(2000);
+		create.gotoAssetTicketSetting();	
+		
+		Thread.sleep(2000);		
+		
 		create.CreateAssetCustomField("Automation - Custom Warranty Field");
 		 
+		Thread.sleep(300);	
 		
 		System.out.println(getTooltipValidation());		 			 	 
 		String actualText1 =  getTooltipValidation();
@@ -140,6 +145,12 @@ public class Admin2Test extends GlobalData{
 		Assert.assertEquals(actualText6, "Checklist deleted successfully");  
      		 
 		 
+		
+		
+		Thread.sleep(5000);	
+		driver.close();
+		
+		
 	}
 	
 	

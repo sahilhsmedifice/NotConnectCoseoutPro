@@ -1,6 +1,5 @@
  package NotConnectClassesTest;
 
-import java.awt.AWTException;
 import java.awt.Robot;
 import java.awt.Toolkit;
 import java.awt.datatransfer.StringSelection;
@@ -22,8 +21,7 @@ import NotConnectClassesPage.CloseoutPage;
 
 public class CloseoutTest extends GlobalData{
 	
-	
-	  
+		  
 	
 	@Test(priority = 1)	
 	public void ImportCloseoutItems() throws InterruptedException {
@@ -32,14 +30,14 @@ public class CloseoutTest extends GlobalData{
 		LoginCredentials();
 		selectProject();
 
-		AutodeskCloseoutItemPage Import = new AutodeskCloseoutItemPage(driver);
+		CloseoutPage Import = new CloseoutPage(driver);
 	
 		Import.gotoCloseoutTab();	
 		Thread.sleep(3000);
 		driver.navigate().refresh();
 		Thread.sleep(8000);
 		Import.openImportModal();
-		Import.importCloseoutExcel2();
+		Import.importCloseoutExcel();
 		
 		Thread.sleep(3000);
 		Import.clickUploadFile();	 
@@ -65,7 +63,7 @@ public class CloseoutTest extends GlobalData{
 	public void BulkEditCloseoutItem() throws InterruptedException {
 	
 	
-		AutodeskCloseoutItemPage BulKEdit = new AutodeskCloseoutItemPage(driver);
+		CloseoutPage BulKEdit = new CloseoutPage(driver);
 		Thread.sleep(5000);	
 	    
 	    WebElement selectAll = driver.findElement(
@@ -96,7 +94,7 @@ public class CloseoutTest extends GlobalData{
 	public void BulkDeleteCloseoutItem() throws InterruptedException {
 	
 	
-		AutodeskCloseoutItemPage BulkDelete = new AutodeskCloseoutItemPage(driver);
+		CloseoutPage BulkDelete = new  CloseoutPage(driver);
 		Thread.sleep(5000);	
 	    
 	    WebElement selectAll = driver.findElement(
@@ -124,7 +122,7 @@ public class CloseoutTest extends GlobalData{
 	public void BulkPermanentDeleteCloseoutItem() throws InterruptedException {
 	
 	
-		AutodeskCloseoutItemPage BulkPDelete = new AutodeskCloseoutItemPage(driver);
+		CloseoutPage BulkPDelete = new  CloseoutPage(driver);
 		Thread.sleep(3000);	
 		
 		driver.findElement(By.id("archiveCloseoutItems")).click();
@@ -151,6 +149,7 @@ public class CloseoutTest extends GlobalData{
 	
     @Test    (priority = 5)
     public void CreateCloseoutItem() throws InterruptedException {
+    	
 //        Initialize();
 //        LoginCredentials();
 //        selectProject();        
@@ -171,7 +170,8 @@ public class CloseoutTest extends GlobalData{
 
     
 		@Test    (priority = 6)
-		public void ApproveCloseoutItem() throws InterruptedException, AWTException {
+		public void ApproveCloseoutItem() throws Exception {
+			
 			 
 			CloseoutPage status = new CloseoutPage(driver);
 			 				
@@ -205,8 +205,10 @@ public class CloseoutTest extends GlobalData{
 			Thread.sleep(3000);
 			chooseFiles.click();						
  			
-		    driver.findElement(By.xpath("//button[.='Choose Files']")).click();
+		    Thread.sleep(3000);
 		    UploadFileRobot();
+//		    uploadFile();
+		    
 			
 //			driver.findElement(By.cssSelector("ngx-dropzone input[type='file']")).sendKeys("C:\\File Types\\blank pdf.pdf");
 		    		     
@@ -285,13 +287,17 @@ public class CloseoutTest extends GlobalData{
 		    
 		    
 			edit.enterItemAndDescription("Automation Closeout 1-Updated", "Description Testing ");			
-			Thread.sleep(1000);				    
-		    		    
-			System.out.println(driver.findElement(By.cssSelector(".swal2-title")).getText());			
-			String actualText2 = getTooltipValidation();
-			Assert.assertEquals(actualText2, "Closeout Item Updated Successfully.");
+			Thread.sleep(30000);				    
+		    		    			 
+			
+			String actualText2 = driver.findElement(By.xpath("//h4[@class='title']")).getText();				
+			System.out.println(actualText2);			
+			Assert.assertEquals(actualText2, "Automation Closeout 1-Updated");
 				  					
 			Thread.sleep(5000);
+			
+			
+			
 		}
 		
 		
@@ -340,7 +346,7 @@ public class CloseoutTest extends GlobalData{
 			String actualText3 = getTooltipValidation();
 			Assert.assertEquals(actualText3, "Closeout Item Restored Successfully.");
 			
-			Thread.sleep(1000);
+			Thread.sleep(3000);
 			  driver.close(); 
 			
 		}
@@ -360,10 +366,4 @@ public class CloseoutTest extends GlobalData{
 
 
 
-
-
-
-
-
-
-
+ 

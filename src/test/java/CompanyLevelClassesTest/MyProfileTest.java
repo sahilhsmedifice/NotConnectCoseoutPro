@@ -113,7 +113,9 @@ public class MyProfileTest extends GlobalData{
 		Assert.assertEquals(passwordvalidate, "Current Password does not match!");
 		
 	 
-	
+		Thread.sleep(5000);	
+		driver.close();
+		
 	
 	}
 	

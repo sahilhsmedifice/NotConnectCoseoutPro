@@ -7,6 +7,8 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.interactions.WheelInput;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
@@ -53,35 +55,39 @@ public class DynamicCloseoutTypePage {
 		By dynamicType = By.id("menuc14");
 	
 	
-	public void gotoDynamicCloseoutType() throws InterruptedException {
-//		driver.findElement(closeout).click();
-//		Thread.sleep(3000);
-//		driver.findElement(dynamicType).click();
+		
+		By sidebarScroll = By.cssSelector("app-vertical-menu .ps");
 		
 		
-		 WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-		    JavascriptExecutor js = (JavascriptExecutor) driver;
+		public void gotoDynamicCloseoutType() throws InterruptedException {
+
+		    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 
 		    driver.findElement(closeout).click();
+		    Thread.sleep(5000);
 
-		    // wait for the submenu item to exist in the DOM (replaces Thread.sleep)
-		    WebElement type = wait.until(ExpectedConditions.presenceOfElementLocated(dynamicType));
+		    // Locate sidebar scroll container
+		    WebElement sidebar = wait.until(
+		        ExpectedConditions.presenceOfElementLocated(sidebarScroll)
+		    );
 
-		    // scroll the sidebar until the item is visible
-		    js.executeScript("arguments[0].scrollIntoView({block: 'center'});", type);
+		    // Scroll down inside sidebar
+		    new Actions(driver)
+		        .scrollFromOrigin(
+		            WheelInput.ScrollOrigin.fromElement(sidebar),
+		            0, 500
+		        ).perform();
+		    
+		    Thread.sleep(3000);
 
+		    // Wait and click Dynamic Closeout Type
 		    wait.until(ExpectedConditions.elementToBeClickable(dynamicType)).click();
+		    
+		    Thread.sleep(2000);
+		    
+		}
 		
-		
-		
-		
-		
-		
-		
-		
-		
-		
-	}
+			 
 	
 	
 	
@@ -225,7 +231,18 @@ public class DynamicCloseoutTypePage {
 	
 	
 	
+
+				// delete closeout type
+				
+	By deletetype = By.xpath("(//a[@title='Delete'])[1]");
+	By yesdelettype = By.xpath("//button[.='Yes, delete it!']");
 	
+	
+	public void deleteCloseoutType() throws InterruptedException {		 
+		driver.findElement(deletetype).click();
+		 Thread.sleep(1000);
+		driver.findElement(yesdelettype).click();
+	}
 	
 	
 	

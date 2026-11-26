@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>38/2/2</td>
+<td>Tests passed/Failed/Skipped:</td><td>162/7/9</td>
 </tr><tr>
-<td>Started on:</td><td>Fri May 29 17:32:24 IST 2026</td>
+<td>Started on:</td><td>Fri Nov 20 14:05:14 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>945 seconds (945166 ms)</td>
+<tr><td>Total time:</td><td>3591 seconds (3591839 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,16 +76,16 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='CloseoutPro.NotConnect.SettingTest.upadteCloseoutType()'><b>upadteCloseoutType</b><br>Test class: CloseoutPro.NotConnect.SettingTest</td>
-<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.fa.fa-pencil.text-primary&quot;}
-  (Session info: chrome=148.0.7778.179)
+<td title='NotConnectClassesTest.CloseoutTest.ApproveCloseoutItem()'><b>ApproveCloseoutItem</b><br>Test class: NotConnectClassesTest.CloseoutTest</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.chip.Approved&quot;}
+  (Session info: chrome=157.0.8103.79)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [f767de52eb1c99469d4c9a5c3922a3d7, findElement {using=css selector, value=.fa.fa-pencil.text-primary}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57130}, goog:processID: 20836, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57130/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f767de52eb1c99469d4c9a5c3922a3d7
+Command: [9af75a24a926e124d89c899e0e87ecfd, findElement {value=.chip.Approved, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49277}, goog:processID: 15808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49277/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9af75a24a926e124d89c899e0e87ecfd
 	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
@@ -97,19 +97,19 @@ Session ID: f767de52eb1c99469d4c9a5c3922a3d7
 	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
-	at CloseoutPro.NotConnect.SettingPage.updateCloseoutType(SettingPage.java:56)
-	at CloseoutPro.NotConnect.SettingTest.upadteCloseoutType(SettingTest.java:78)
+	at NotConnectClassesPage.CloseoutPage.getApproveStatus(CloseoutPage.java:177)
+	at NotConnectClassesTest.CloseoutTest.ApproveCloseoutItem(CloseoutTest.java:218)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2077884890", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace2077884890'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.fa.fa-pencil.text-primary&quot;}
-  (Session info: chrome=148.0.7778.179)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace640093047", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace640093047'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.chip.Approved&quot;}
+  (Session info: chrome=157.0.8103.79)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [f767de52eb1c99469d4c9a5c3922a3d7, findElement {using=css selector, value=.fa.fa-pencil.text-primary}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57130}, goog:processID: 20836, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57130/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f767de52eb1c99469d4c9a5c3922a3d7
+Command: [9af75a24a926e124d89c899e0e87ecfd, findElement {value=.chip.Approved, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49277}, goog:processID: 15808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49277/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9af75a24a926e124d89c899e0e87ecfd
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -124,8 +124,8 @@ Session ID: f767de52eb1c99469d4c9a5c3922a3d7
 	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
-	at CloseoutPro.NotConnect.SettingPage.updateCloseoutType(SettingPage.java:56)
-	at CloseoutPro.NotConnect.SettingTest.upadteCloseoutType(SettingTest.java:78)
+	at NotConnectClassesPage.CloseoutPage.getApproveStatus(CloseoutPage.java:177)
+	at NotConnectClassesTest.CloseoutTest.ApproveCloseoutItem(CloseoutTest.java:218)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -153,19 +153,19 @@ Session ID: f767de52eb1c99469d4c9a5c3922a3d7
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>13</td>
-<td>CloseoutPro.NotConnect.SettingTest@4ee203eb</td></tr>
+<td>53</td>
+<td>NotConnectClassesTest.CloseoutTest@2a7ed1f</td></tr>
 <tr>
-<td title='CloseoutPro.NotConnect.SettingTest.deleteCloseoutType()'><b>deleteCloseoutType</b><br>Test class: CloseoutPro.NotConnect.SettingTest</td>
-<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.fa.fa-trash-o.text-primary&quot;}
-  (Session info: chrome=148.0.7778.179)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+<td title='AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_EditSpecification()'><b>Autodesk_EditSpecification</b><br>Test class: AutodeskClassesTest.Autodesk_SpecificationTest</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span class=&quot;p-accordion-header-text ng-tns-c297-25 ng-star-inserted&quot;&gt;...&lt;/span&gt; is not clickable at point (249, 159). Other element would receive the click: &lt;div _ngcontent-hjm-c476=&quot;&quot; id=&quot;addCustomSpecificationType&quot; role=&quot;dialog&quot; aria-labelledby=&quot;modal-primary-label&quot; data-keyboard=&quot;false&quot; data-backdrop=&quot;static&quot; class=&quot;modal fade show&quot; style=&quot;padding: 0px; top: 10%; display: block;&quot; aria-modal=&quot;true&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=157.0.8103.79)
 Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [f767de52eb1c99469d4c9a5c3922a3d7, findElement {using=css selector, value=.fa.fa-trash-o.text-primary}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57130}, goog:processID: 20836, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57130/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f767de52eb1c99469d4c9a5c3922a3d7
+Command: [cf6d95e431c1d999fe7f980d7e618a53, clickElement {id=f.0BC2468175122605C6DFC252B7E335BB.d.EF8E7E9753A37E6D82948FF7366A5C8A.e.779}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63409}, goog:processID: 19320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63409/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (cf6d95e431c1d999fe7f980d7e618a53)] -&gt; xpath: //span[.=&apos; Division-01 General Requirements &apos;]]
+Session ID: cf6d95e431c1d999fe7f980d7e618a53
 	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
@@ -173,23 +173,21 @@ Session ID: f767de52eb1c99469d4c9a5c3922a3d7
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
-	at CloseoutPro.NotConnect.SettingPage.deleteCloseoutType(SettingPage.java:69)
-	at CloseoutPro.NotConnect.SettingTest.deleteCloseoutType(SettingTest.java:88)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at NotConnectClassesPage.specificationPage.EditSpecification(specificationPage.java:54)
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_EditSpecification(Autodesk_SpecificationTest.java:45)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1417140494", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1417140494'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.fa.fa-trash-o.text-primary&quot;}
-  (Session info: chrome=148.0.7778.179)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace970960343", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace970960343'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span class=&quot;p-accordion-header-text ng-tns-c297-25 ng-star-inserted&quot;&gt;...&lt;/span&gt; is not clickable at point (249, 159). Other element would receive the click: &lt;div _ngcontent-hjm-c476=&quot;&quot; id=&quot;addCustomSpecificationType&quot; role=&quot;dialog&quot; aria-labelledby=&quot;modal-primary-label&quot; data-keyboard=&quot;false&quot; data-backdrop=&quot;static&quot; class=&quot;modal fade show&quot; style=&quot;padding: 0px; top: 10%; display: block;&quot; aria-modal=&quot;true&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=157.0.8103.79)
 Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [f767de52eb1c99469d4c9a5c3922a3d7, findElement {using=css selector, value=.fa.fa-trash-o.text-primary}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57130}, goog:processID: 20836, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57130/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f767de52eb1c99469d4c9a5c3922a3d7
+Command: [cf6d95e431c1d999fe7f980d7e618a53, clickElement {id=f.0BC2468175122605C6DFC252B7E335BB.d.EF8E7E9753A37E6D82948FF7366A5C8A.e.779}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63409}, goog:processID: 19320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63409/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (cf6d95e431c1d999fe7f980d7e618a53)] -&gt; xpath: //span[.=&apos; Division-01 General Requirements &apos;]]
+Session ID: cf6d95e431c1d999fe7f980d7e618a53
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -200,12 +198,10 @@ Session ID: f767de52eb1c99469d4c9a5c3922a3d7
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
-	at CloseoutPro.NotConnect.SettingPage.deleteCloseoutType(SettingPage.java:69)
-	at CloseoutPro.NotConnect.SettingTest.deleteCloseoutType(SettingTest.java:88)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at NotConnectClassesPage.specificationPage.EditSpecification(specificationPage.java:54)
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_EditSpecification(Autodesk_SpecificationTest.java:45)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -233,8 +229,363 @@ Session ID: f767de52eb1c99469d4c9a5c3922a3d7
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>13</td>
-<td>CloseoutPro.NotConnect.SettingTest@4ee203eb</td></tr>
+<td>6</td>
+<td>AutodeskClassesTest.Autodesk_SpecificationTest@3116c353</td></tr>
+<tr>
+<td title='AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_UploadSpecification()'><b>Autodesk_UploadSpecification</b><br>Test class: AutodeskClassesTest.Autodesk_SpecificationTest</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;div class=&quot;card&quot; id=&quot;menu13&quot;&gt;...&lt;/div&gt; is not clickable at point (34, 217). Other element would receive the click: &lt;div _ngcontent-hjm-c476=&quot;&quot; id=&quot;addCustomSpecificationType&quot; role=&quot;dialog&quot; aria-labelledby=&quot;modal-primary-label&quot; data-keyboard=&quot;false&quot; data-backdrop=&quot;static&quot; class=&quot;modal fade show&quot; style=&quot;padding: 0px; top: 10%; display: block;&quot; aria-modal=&quot;true&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=157.0.8103.79)
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cf6d95e431c1d999fe7f980d7e618a53, clickElement {id=f.0BC2468175122605C6DFC252B7E335BB.d.EF8E7E9753A37E6D82948FF7366A5C8A.e.780}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63409}, goog:processID: 19320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63409/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (cf6d95e431c1d999fe7f980d7e618a53)] -&gt; id: menu13]
+Session ID: cf6d95e431c1d999fe7f980d7e618a53
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at NotConnectClassesPage.specificationPage.addSpecification(specificationPage.java:32)
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_UploadSpecification(Autodesk_SpecificationTest.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace505157172", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace505157172'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;div class=&quot;card&quot; id=&quot;menu13&quot;&gt;...&lt;/div&gt; is not clickable at point (34, 217). Other element would receive the click: &lt;div _ngcontent-hjm-c476=&quot;&quot; id=&quot;addCustomSpecificationType&quot; role=&quot;dialog&quot; aria-labelledby=&quot;modal-primary-label&quot; data-keyboard=&quot;false&quot; data-backdrop=&quot;static&quot; class=&quot;modal fade show&quot; style=&quot;padding: 0px; top: 10%; display: block;&quot; aria-modal=&quot;true&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=157.0.8103.79)
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cf6d95e431c1d999fe7f980d7e618a53, clickElement {id=f.0BC2468175122605C6DFC252B7E335BB.d.EF8E7E9753A37E6D82948FF7366A5C8A.e.780}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63409}, goog:processID: 19320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63409/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (cf6d95e431c1d999fe7f980d7e618a53)] -&gt; id: menu13]
+Session ID: cf6d95e431c1d999fe7f980d7e618a53
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at NotConnectClassesPage.specificationPage.addSpecification(specificationPage.java:32)
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_UploadSpecification(Autodesk_SpecificationTest.java:95)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>6</td>
+<td>AutodeskClassesTest.Autodesk_SpecificationTest@3116c353</td></tr>
+<tr>
+<td title='AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_AddSpecification()'><b>Autodesk_AddSpecification</b><br>Test class: AutodeskClassesTest.Autodesk_SpecificationTest</td>
+<td><div><pre>java.lang.AssertionError: expected [Specification added successfully] but found [Specification number already exists, try a different number.]
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_AddSpecification(Autodesk_SpecificationTest.java:30)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace788107378", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace788107378'><pre>java.lang.AssertionError: expected [Specification added successfully] but found [Specification number already exists, try a different number.]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at org.testng.Assert.assertEquals(Assert.java:666)
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_AddSpecification(Autodesk_SpecificationTest.java:30)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>36</td>
+<td>AutodeskClassesTest.Autodesk_SpecificationTest@3116c353</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutTest.RejectCloseoutItem()'><b>RejectCloseoutItem</b><br>Test class: NotConnectClassesTest.CloseoutTest</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//span[@mattooltip=&apos;Reject&apos;]&quot;}
+  (Session info: chrome=157.0.8103.79)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9af75a24a926e124d89c899e0e87ecfd, findElement {value=//span[@mattooltip=&apos;Reject&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49277}, goog:processID: 15808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49277/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9af75a24a926e124d89c899e0e87ecfd
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at NotConnectClassesPage.CloseoutPage.clickReject(CloseoutPage.java:187)
+	at NotConnectClassesTest.CloseoutTest.RejectCloseoutItem(CloseoutTest.java:236)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1314740929", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1314740929'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//span[@mattooltip=&apos;Reject&apos;]&quot;}
+  (Session info: chrome=157.0.8103.79)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9af75a24a926e124d89c899e0e87ecfd, findElement {value=//span[@mattooltip=&apos;Reject&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49277}, goog:processID: 15808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49277/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9af75a24a926e124d89c899e0e87ecfd
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at NotConnectClassesPage.CloseoutPage.clickReject(CloseoutPage.java:187)
+	at NotConnectClassesTest.CloseoutTest.RejectCloseoutItem(CloseoutTest.java:236)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>10</td>
+<td>NotConnectClassesTest.CloseoutTest@2a7ed1f</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutTest.AddComments()'><b>AddComments</b><br>Test class: NotConnectClassesTest.CloseoutTest</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;button _ngcontent-rje-c593=&quot;&quot; id=&quot;btn-chat&quot; class=&quot;btn btn-primary&quot;&gt;...&lt;/button&gt; is not clickable at point (1468, 648). Other element would receive the click: &lt;div class=&quot;d-flex align-items-center justify-content-center p-2&quot; style=&quot;background-color: #f5f5f5; color: #606062;&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=157.0.8103.79)
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9af75a24a926e124d89c899e0e87ecfd, clickElement {id=f.8B8E996F2D457C4E560B8BC9F78F6EB2.d.BC6ECEB2D7A94F6DD58FF98E9719C9F2.e.1297}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49277}, goog:processID: 15808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49277/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (9af75a24a926e124d89c899e0e87ecfd)] -&gt; xpath: //button[.=&apos; Send &apos;]]
+Session ID: 9af75a24a926e124d89c899e0e87ecfd
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at NotConnectClassesPage.CloseoutPage.enterText(CloseoutPage.java:209)
+	at NotConnectClassesTest.CloseoutTest.AddComments(CloseoutTest.java:257)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace862791841", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace862791841'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;button _ngcontent-rje-c593=&quot;&quot; id=&quot;btn-chat&quot; class=&quot;btn btn-primary&quot;&gt;...&lt;/button&gt; is not clickable at point (1468, 648). Other element would receive the click: &lt;div class=&quot;d-flex align-items-center justify-content-center p-2&quot; style=&quot;background-color: #f5f5f5; color: #606062;&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=157.0.8103.79)
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9af75a24a926e124d89c899e0e87ecfd, clickElement {id=f.8B8E996F2D457C4E560B8BC9F78F6EB2.d.BC6ECEB2D7A94F6DD58FF98E9719C9F2.e.1297}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49277}, goog:processID: 15808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49277/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (9af75a24a926e124d89c899e0e87ecfd)] -&gt; xpath: //button[.=&apos; Send &apos;]]
+Session ID: 9af75a24a926e124d89c899e0e87ecfd
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at NotConnectClassesPage.CloseoutPage.enterText(CloseoutPage.java:209)
+	at NotConnectClassesTest.CloseoutTest.AddComments(CloseoutTest.java:257)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>6</td>
+<td>NotConnectClassesTest.CloseoutTest@2a7ed1f</td></tr>
+<tr>
+<td title='AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_DeleteSpecification()'><b>Autodesk_DeleteSpecification</b><br>Test class: AutodeskClassesTest.Autodesk_SpecificationTest</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//span[@title=&apos;Delete&apos;]&quot;}
+  (Session info: chrome=157.0.8103.79)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cf6d95e431c1d999fe7f980d7e618a53, findElement {value=//span[@title=&apos;Delete&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63409}, goog:processID: 19320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63409/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cf6d95e431c1d999fe7f980d7e618a53
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at NotConnectClassesPage.specificationPage.deleteSpec(specificationPage.java:76)
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_DeleteSpecification(Autodesk_SpecificationTest.java:66)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace560980305", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace560980305'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//span[@title=&apos;Delete&apos;]&quot;}
+  (Session info: chrome=157.0.8103.79)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cf6d95e431c1d999fe7f980d7e618a53, findElement {value=//span[@title=&apos;Delete&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63409}, goog:processID: 19320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63409/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cf6d95e431c1d999fe7f980d7e618a53
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at NotConnectClassesPage.specificationPage.deleteSpec(specificationPage.java:76)
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_DeleteSpecification(Autodesk_SpecificationTest.java:66)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:269)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>15</td>
+<td>AutodeskClassesTest.Autodesk_SpecificationTest@3116c353</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
@@ -245,195 +596,815 @@ Session ID: f767de52eb1c99469d4c9a5c3922a3d7
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='CloseoutPro.NotConnect.LoginTest.LoginWithWrongEmail()'><b>LoginWithWrongEmail</b><br>Test class: CloseoutPro.NotConnect.LoginTest</td>
-<td></td>
-<td>18</td>
-<td>CloseoutPro.NotConnect.LoginTest@15d49048</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.CloseoutTest.AddComments()'><b>AddComments</b><br>Test class: CloseoutPro.NotConnect.CloseoutTest</td>
-<td></td>
-<td>6</td>
-<td>CloseoutPro.NotConnect.CloseoutTest@10289886</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.SettingTest.createCloseoutType()'><b>createCloseoutType</b><br>Test class: CloseoutPro.NotConnect.SettingTest</td>
-<td></td>
-<td>9</td>
-<td>CloseoutPro.NotConnect.SettingTest@4ee203eb</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.CloseoutTest.createCloseoutItem()'><b>createCloseoutItem</b><br>Test class: CloseoutPro.NotConnect.CloseoutTest</td>
-<td></td>
-<td>5</td>
-<td>CloseoutPro.NotConnect.CloseoutTest@10289886</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.CloseoutTest.deleteAndRestoreCloseoutItem()'><b>deleteAndRestoreCloseoutItem</b><br>Test class: CloseoutPro.NotConnect.CloseoutTest</td>
-<td></td>
-<td>6</td>
-<td>CloseoutPro.NotConnect.CloseoutTest@10289886</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.WarrantyTest.WarrantyTicket()'><b>WarrantyTicket</b><br>Test class: CloseoutPro.NotConnect.WarrantyTest</td>
-<td></td>
-<td>34</td>
-<td>CloseoutPro.NotConnect.WarrantyTest@461ad730</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.ProjectsTest.RestoreProject()'><b>RestoreProject</b><br>Test class: CloseoutPro.NotConnect.ProjectsTest</td>
-<td></td>
-<td>12</td>
-<td>CloseoutPro.NotConnect.ProjectsTest@730d2164</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.ProjectsTest.Projects()'><b>Projects</b><br>Test class: CloseoutPro.NotConnect.ProjectsTest</td>
-<td></td>
-<td>23</td>
-<td>CloseoutPro.NotConnect.ProjectsTest@730d2164</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.CloseoutTest.UpdateCloseoutItem()'><b>UpdateCloseoutItem</b><br>Test class: CloseoutPro.NotConnect.CloseoutTest</td>
-<td></td>
-<td>14</td>
-<td>CloseoutPro.NotConnect.CloseoutTest@10289886</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.WarrantyTest.SuspendAndResumeTicket()'><b>SuspendAndResumeTicket</b><br>Test class: CloseoutPro.NotConnect.WarrantyTest</td>
+<td title='CompanyLevelClassesTest.MyProfileTest.DisableNotifications()'><b>DisableNotifications</b><br>Test class: CompanyLevelClassesTest.MyProfileTest</td>
 <td></td>
 <td>8</td>
-<td>CloseoutPro.NotConnect.WarrantyTest@461ad730</td></tr>
+<td>CompanyLevelClassesTest.MyProfileTest@37911f88</td></tr>
 <tr>
-<td title='CloseoutPro.NotConnect.UserDirectoryTest.UserDirectary()'><b>UserDirectary</b><br>Test class: CloseoutPro.NotConnect.UserDirectoryTest</td>
+<td title='AutodeskClassesTest.AutodeskAssetTest.editAsset()'><b>editAsset</b><br>Test class: AutodeskClassesTest.AutodeskAssetTest</td>
 <td></td>
-<td>26</td>
-<td>CloseoutPro.NotConnect.UserDirectoryTest@20bd8be5</td></tr>
+<td>19</td>
+<td>AutodeskClassesTest.AutodeskAssetTest@3224a577</td></tr>
 <tr>
-<td title='CloseoutPro.NotConnect.MyProfileTest.EditMyProfile()'><b>EditMyProfile</b><br>Test class: CloseoutPro.NotConnect.MyProfileTest</td>
+<td title='NotConnectClassesTest.DynamicCloseoutTypeTest.RejectCloseoutItem_DynamicType()'><b>RejectCloseoutItem_DynamicType</b><br>Test class: NotConnectClassesTest.DynamicCloseoutTypeTest</td>
 <td></td>
-<td>36</td>
-<td>CloseoutPro.NotConnect.MyProfileTest@36804139</td></tr>
+<td>8</td>
+<td>NotConnectClassesTest.DynamicCloseoutTypeTest@2cb2fc20</td></tr>
 <tr>
-<td title='CloseoutPro.NotConnect.ProjectsTest.editProject()'><b>editProject</b><br>Test class: CloseoutPro.NotConnect.ProjectsTest</td>
+<td title='AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest.Autodesk_RejectCloseoutItem_DynamicType()'><b>Autodesk_RejectCloseoutItem_DynamicType</b><br>Test class: AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest</td>
 <td></td>
-<td>14</td>
-<td>CloseoutPro.NotConnect.ProjectsTest@730d2164</td></tr>
+<td>11</td>
+<td>AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest@352ff4da</td></tr>
 <tr>
-<td title='CloseoutPro.NotConnect.LoginTest.LoginWithValidCredentials()'><b>LoginWithValidCredentials</b><br>Test class: CloseoutPro.NotConnect.LoginTest</td>
+<td title='CompanyLevelClassesTest.Admin1Test.CreateWarrantyNotificationSetting()'><b>CreateWarrantyNotificationSetting</b><br>Test class: CompanyLevelClassesTest.Admin1Test</td>
+<td></td>
+<td>7</td>
+<td>CompanyLevelClassesTest.Admin1Test@4d6025c5</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutItemTest.Autodesk_deleteCloseoutItem()'><b>Autodesk_deleteCloseoutItem</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutItemTest</td>
 <td></td>
 <td>5</td>
-<td>CloseoutPro.NotConnect.LoginTest@15d49048</td></tr>
+<td>AutodeskClassesTest.AutodeskCloseoutItemTest@f627d13</td></tr>
 <tr>
-<td title='CloseoutPro.NotConnect.UserDirectoryTest.editUser()'><b>editUser</b><br>Test class: CloseoutPro.NotConnect.UserDirectoryTest</td>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_DeleteWarranty()'><b>Autodesk_DeleteWarranty</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td></td>
+<td>12</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.LoginTest.LoginWithWrongEmailandPassword()'><b>LoginWithWrongEmailandPassword</b><br>Test class: CompanyLevelClassesTest.LoginTest</td>
+<td></td>
+<td>6</td>
+<td>CompanyLevelClassesTest.LoginTest@239105a8</td></tr>
+<tr>
+<td title='NotConnectClassesTest.WarrantyTest.DeleteWarranty()'><b>DeleteWarranty</b><br>Test class: NotConnectClassesTest.WarrantyTest</td>
+<td></td>
+<td>12</td>
+<td>NotConnectClassesTest.WarrantyTest@723e88f9</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin1Test.DisableWarrantyNotificationSetting()'><b>DisableWarrantyNotificationSetting</b><br>Test class: CompanyLevelClassesTest.Admin1Test</td>
 <td></td>
 <td>5</td>
-<td>CloseoutPro.NotConnect.UserDirectoryTest@20bd8be5</td></tr>
+<td>CompanyLevelClassesTest.Admin1Test@4d6025c5</td></tr>
 <tr>
-<td title='CloseoutPro.NotConnect.AssetsTest.editAsset()'><b>editAsset</b><br>Test class: CloseoutPro.NotConnect.AssetsTest</td>
+<td title='AutodeskClassesTest.AutodeskValidateSyncDataTest.AutodeskSpecificationsValidate()'><b>AutodeskSpecificationsValidate</b><br>Test class: AutodeskClassesTest.AutodeskValidateSyncDataTest</td>
 <td></td>
-<td>14</td>
-<td>CloseoutPro.NotConnect.AssetsTest@5c86dbc5</td></tr>
+<td>18</td>
+<td>AutodeskClassesTest.AutodeskValidateSyncDataTest@6ea2bc93</td></tr>
 <tr>
-<td title='CloseoutPro.NotConnect.CloseoutTest.ApproveCloseoutItem()'><b>ApproveCloseoutItem</b><br>Test class: CloseoutPro.NotConnect.CloseoutTest</td>
+<td title='AutodeskClassesTest.AutodeskCloseoutSubTypeTest.Autodesk_RejectCloseoutItem_CloseoutSubType()'><b>Autodesk_RejectCloseoutItem_CloseoutSubType</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutSubTypeTest</td>
 <td></td>
-<td>38</td>
-<td>CloseoutPro.NotConnect.CloseoutTest@10289886</td></tr>
+<td>8</td>
+<td>AutodeskClassesTest.AutodeskCloseoutSubTypeTest@4e928fbf</td></tr>
 <tr>
-<td title='CloseoutPro.NotConnect.WarrantyTest.createWarrantyTicket()'><b>createWarrantyTicket</b><br>Test class: CloseoutPro.NotConnect.WarrantyTest</td>
-<td></td>
-<td>298</td>
-<td>CloseoutPro.NotConnect.WarrantyTest@461ad730</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.MyProfileTest.ChangePassword()'><b>ChangePassword</b><br>Test class: CloseoutPro.NotConnect.MyProfileTest</td>
-<td></td>
-<td>3</td>
-<td>CloseoutPro.NotConnect.MyProfileTest@36804139</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.WarrantyTest.deleteAndPermanentDeleteWarranty()'><b>deleteAndPermanentDeleteWarranty</b><br>Test class: CloseoutPro.NotConnect.WarrantyTest</td>
+<td title='AutodeskClassesTest.AutodeskPlannerTest.Autodesk_CommentsTasks()'><b>Autodesk_CommentsTasks</b><br>Test class: AutodeskClassesTest.AutodeskPlannerTest</td>
 <td></td>
 <td>10</td>
-<td>CloseoutPro.NotConnect.WarrantyTest@461ad730</td></tr>
+<td>AutodeskClassesTest.AutodeskPlannerTest@748741cb</td></tr>
 <tr>
-<td title='CloseoutPro.NotConnect.specificationTest.UploadSpecification()'><b>UploadSpecification</b><br>Test class: CloseoutPro.NotConnect.specificationTest</td>
-<td></td>
-<td>22</td>
-<td>CloseoutPro.NotConnect.specificationTest@24959ca4</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.WarrantyTest.closeWarrantyTicket()'><b>closeWarrantyTicket</b><br>Test class: CloseoutPro.NotConnect.WarrantyTest</td>
-<td></td>
-<td>12</td>
-<td>CloseoutPro.NotConnect.WarrantyTest@461ad730</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.ProjectsTest.deleteProject()'><b>deleteProject</b><br>Test class: CloseoutPro.NotConnect.ProjectsTest</td>
-<td></td>
-<td>5</td>
-<td>CloseoutPro.NotConnect.ProjectsTest@730d2164</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.CloseoutTest.RejectCloseoutItem()'><b>RejectCloseoutItem</b><br>Test class: CloseoutPro.NotConnect.CloseoutTest</td>
-<td></td>
-<td>8</td>
-<td>CloseoutPro.NotConnect.CloseoutTest@10289886</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.AssetsTest.createAsset()'><b>createAsset</b><br>Test class: CloseoutPro.NotConnect.AssetsTest</td>
-<td></td>
-<td>24</td>
-<td>CloseoutPro.NotConnect.AssetsTest@5c86dbc5</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.UserDirectoryTest.deleteUser()'><b>deleteUser</b><br>Test class: CloseoutPro.NotConnect.UserDirectoryTest</td>
+<td title='AutodeskClassesTest.AutodeskSettingtest.Autodesk_updatePhase()'><b>Autodesk_updatePhase</b><br>Test class: AutodeskClassesTest.AutodeskSettingtest</td>
 <td></td>
 <td>4</td>
-<td>CloseoutPro.NotConnect.UserDirectoryTest@20bd8be5</td></tr>
+<td>AutodeskClassesTest.AutodeskSettingtest@3e44f2a5</td></tr>
 <tr>
-<td title='CloseoutPro.NotConnect.ProjectsTest.createProject()'><b>createProject</b><br>Test class: CloseoutPro.NotConnect.ProjectsTest</td>
+<td title='NotConnectClassesTest.AssetsTest.deleteAsset()'><b>deleteAsset</b><br>Test class: NotConnectClassesTest.AssetsTest</td>
 <td></td>
-<td>5</td>
-<td>CloseoutPro.NotConnect.ProjectsTest@730d2164</td></tr>
+<td>2</td>
+<td>NotConnectClassesTest.AssetsTest@4f4c4b1a</td></tr>
 <tr>
-<td title='CloseoutPro.NotConnect.AssetsTest.Assets()'><b>Assets</b><br>Test class: CloseoutPro.NotConnect.AssetsTest</td>
-<td></td>
-<td>37</td>
-<td>CloseoutPro.NotConnect.AssetsTest@5c86dbc5</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.SettingTest.Settings()'><b>Settings</b><br>Test class: CloseoutPro.NotConnect.SettingTest</td>
-<td></td>
-<td>39</td>
-<td>CloseoutPro.NotConnect.SettingTest@4ee203eb</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.specificationTest.Specifications()'><b>Specifications</b><br>Test class: CloseoutPro.NotConnect.specificationTest</td>
-<td></td>
-<td>39</td>
-<td>CloseoutPro.NotConnect.specificationTest@24959ca4</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.SettingTest.deletePhase()'><b>deletePhase</b><br>Test class: CloseoutPro.NotConnect.SettingTest</td>
-<td></td>
-<td>4</td>
-<td>CloseoutPro.NotConnect.SettingTest@4ee203eb</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.specificationTest.AddSpecification()'><b>AddSpecification</b><br>Test class: CloseoutPro.NotConnect.specificationTest</td>
-<td></td>
-<td>5</td>
-<td>CloseoutPro.NotConnect.specificationTest@24959ca4</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.SettingTest.createPhase()'><b>createPhase</b><br>Test class: CloseoutPro.NotConnect.SettingTest</td>
-<td></td>
-<td>18</td>
-<td>CloseoutPro.NotConnect.SettingTest@4ee203eb</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.WarrantyTest.UpdateWarrantyTicket()'><b>UpdateWarrantyTicket</b><br>Test class: CloseoutPro.NotConnect.WarrantyTest</td>
-<td></td>
-<td>20</td>
-<td>CloseoutPro.NotConnect.WarrantyTest@461ad730</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.LoginTest.LoginWithWrongPassword()'><b>LoginWithWrongPassword</b><br>Test class: CloseoutPro.NotConnect.LoginTest</td>
-<td></td>
-<td>3</td>
-<td>CloseoutPro.NotConnect.LoginTest@15d49048</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.CloseoutTest.CloseoutItem()'><b>CloseoutItem</b><br>Test class: CloseoutPro.NotConnect.CloseoutTest</td>
-<td></td>
-<td>33</td>
-<td>CloseoutPro.NotConnect.CloseoutTest@10289886</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.SettingTest.updatePhase()'><b>updatePhase</b><br>Test class: CloseoutPro.NotConnect.SettingTest</td>
-<td></td>
-<td>4</td>
-<td>CloseoutPro.NotConnect.SettingTest@4ee203eb</td></tr>
-<tr>
-<td title='CloseoutPro.NotConnect.UserDirectoryTest.CreateUser()'><b>CreateUser</b><br>Test class: CloseoutPro.NotConnect.UserDirectoryTest</td>
+<td title='CompanyLevelClassesTest.Admin2Test.EditAssetCustomField()'><b>EditAssetCustomField</b><br>Test class: CompanyLevelClassesTest.Admin2Test</td>
 <td></td>
 <td>6</td>
-<td>CloseoutPro.NotConnect.UserDirectoryTest@20bd8be5</td></tr>
+<td>CompanyLevelClassesTest.Admin2Test@7f284218</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.UserDirectoryTest.CreateUser()'><b>CreateUser</b><br>Test class: CompanyLevelClassesTest.UserDirectoryTest</td>
+<td></td>
+<td>14</td>
+<td>CompanyLevelClassesTest.UserDirectoryTest@6f1c29b7</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.MyProfileTest.UploadProfilePIcture()'><b>UploadProfilePIcture</b><br>Test class: CompanyLevelClassesTest.MyProfileTest</td>
+<td></td>
+<td>8</td>
+<td>CompanyLevelClassesTest.MyProfileTest@37911f88</td></tr>
+<tr>
+<td title='NotConnectClassesTest.ProjectsTest.deleteProject()'><b>deleteProject</b><br>Test class: NotConnectClassesTest.ProjectsTest</td>
+<td></td>
+<td>5</td>
+<td>NotConnectClassesTest.ProjectsTest@407a7f2a</td></tr>
+<tr>
+<td title='NotConnectClassesTest.PlannerTest.createChecklist()'><b>createChecklist</b><br>Test class: NotConnectClassesTest.PlannerTest</td>
+<td></td>
+<td>46</td>
+<td>NotConnectClassesTest.PlannerTest@64e7619d</td></tr>
+<tr>
+<td title='NotConnectClassesTest.PlannerTest.deleteChecklist()'><b>deleteChecklist</b><br>Test class: NotConnectClassesTest.PlannerTest</td>
+<td></td>
+<td>9</td>
+<td>NotConnectClassesTest.PlannerTest@64e7619d</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCustomRoleTest.Autodesk_VerifyNewAddedRole()'><b>Autodesk_VerifyNewAddedRole</b><br>Test class: AutodeskClassesTest.AutodeskCustomRoleTest</td>
+<td></td>
+<td>19</td>
+<td>AutodeskClassesTest.AutodeskCustomRoleTest@295cf707</td></tr>
+<tr>
+<td title='NotConnectClassesTest.PlannerTest.createTask()'><b>createTask</b><br>Test class: NotConnectClassesTest.PlannerTest</td>
+<td></td>
+<td>14</td>
+<td>NotConnectClassesTest.PlannerTest@64e7619d</td></tr>
+<tr>
+<td title='NotConnectClassesTest.specificationTest.EditSpecification()'><b>EditSpecification</b><br>Test class: NotConnectClassesTest.specificationTest</td>
+<td></td>
+<td>8</td>
+<td>NotConnectClassesTest.specificationTest@4ea5b703</td></tr>
+<tr>
+<td title='NotConnectClassesTest.SettingTest.deletePhase()'><b>deletePhase</b><br>Test class: NotConnectClassesTest.SettingTest</td>
+<td></td>
+<td>7</td>
+<td>NotConnectClassesTest.SettingTest@5f0fd5a0</td></tr>
+<tr>
+<td title='NotConnectClassesTest.ProjectsTest.editProject()'><b>editProject</b><br>Test class: NotConnectClassesTest.ProjectsTest</td>
+<td></td>
+<td>16</td>
+<td>NotConnectClassesTest.ProjectsTest@407a7f2a</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutTest.BulkDeleteCloseoutItem()'><b>BulkDeleteCloseoutItem</b><br>Test class: NotConnectClassesTest.CloseoutTest</td>
+<td></td>
+<td>8</td>
+<td>NotConnectClassesTest.CloseoutTest@2a7ed1f</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutSubTypeTest.deleteCloseoutItem_CloseoutSubType()'><b>deleteCloseoutItem_CloseoutSubType</b><br>Test class: NotConnectClassesTest.CloseoutSubTypeTest</td>
+<td></td>
+<td>5</td>
+<td>NotConnectClassesTest.CloseoutSubTypeTest@3fa247d1</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest.Autodesk_ApproveCloseoutItem_DynamicType()'><b>Autodesk_ApproveCloseoutItem_DynamicType</b><br>Test class: AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest</td>
+<td></td>
+<td>47</td>
+<td>AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest@352ff4da</td></tr>
+<tr>
+<td title='NotConnectClassesTest.WarrantyTest.DeleteWorkflowTemplate()'><b>DeleteWorkflowTemplate</b><br>Test class: NotConnectClassesTest.WarrantyTest</td>
+<td></td>
+<td>8</td>
+<td>NotConnectClassesTest.WarrantyTest@723e88f9</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_UpdateWarrantyTicket()'><b>Autodesk_UpdateWarrantyTicket</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td></td>
+<td>29</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCustomRoleTest.Autodesk_CreateDuplicateRole()'><b>Autodesk_CreateDuplicateRole</b><br>Test class: AutodeskClassesTest.AutodeskCustomRoleTest</td>
+<td></td>
+<td>15</td>
+<td>AutodeskClassesTest.AutodeskCustomRoleTest@295cf707</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCustomRoleTest.Autodesk_RemoveCustumRole()'><b>Autodesk_RemoveCustumRole</b><br>Test class: AutodeskClassesTest.AutodeskCustomRoleTest</td>
+<td></td>
+<td>12</td>
+<td>AutodeskClassesTest.AutodeskCustomRoleTest@295cf707</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutItemTest.Autodesk_ApproveCloseoutItem()'><b>Autodesk_ApproveCloseoutItem</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutItemTest</td>
+<td></td>
+<td>48</td>
+<td>AutodeskClassesTest.AutodeskCloseoutItemTest@f627d13</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CustomRoleTest.Autodesk_CreateDuplicateRole()'><b>Autodesk_CreateDuplicateRole</b><br>Test class: NotConnectClassesTest.CustomRoleTest</td>
+<td></td>
+<td>15</td>
+<td>NotConnectClassesTest.CustomRoleTest@495ee280</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_ImportWarrantyTickets()'><b>Autodesk_ImportWarrantyTickets</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td></td>
+<td>9</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutSubTypeTest.AddComments_CloseoutSubType()'><b>AddComments_CloseoutSubType</b><br>Test class: NotConnectClassesTest.CloseoutSubTypeTest</td>
+<td></td>
+<td>7</td>
+<td>NotConnectClassesTest.CloseoutSubTypeTest@3fa247d1</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskPlannerTest.Autodesk_deleteChecklist()'><b>Autodesk_deleteChecklist</b><br>Test class: AutodeskClassesTest.AutodeskPlannerTest</td>
+<td></td>
+<td>19</td>
+<td>AutodeskClassesTest.AutodeskPlannerTest@748741cb</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_DeleteWorkflowTemplate()'><b>Autodesk_DeleteWorkflowTemplate</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td></td>
+<td>8</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutItemTest.Autodesk_RejectCloseoutItem()'><b>Autodesk_RejectCloseoutItem</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutItemTest</td>
+<td></td>
+<td>8</td>
+<td>AutodeskClassesTest.AutodeskCloseoutItemTest@f627d13</td></tr>
+<tr>
+<td title='NotConnectClassesTest.ProjectsTest.createProject()'><b>createProject</b><br>Test class: NotConnectClassesTest.ProjectsTest</td>
+<td></td>
+<td>6</td>
+<td>NotConnectClassesTest.ProjectsTest@407a7f2a</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutTest.RestoreCloseoutItem()'><b>RestoreCloseoutItem</b><br>Test class: NotConnectClassesTest.CloseoutTest</td>
+<td></td>
+<td>4</td>
+<td>NotConnectClassesTest.CloseoutTest@2a7ed1f</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin1Test.DeleteWarrantyNotificationSetting()'><b>DeleteWarrantyNotificationSetting</b><br>Test class: CompanyLevelClassesTest.Admin1Test</td>
+<td></td>
+<td>13</td>
+<td>CompanyLevelClassesTest.Admin1Test@4d6025c5</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutItemTest.Autodesk_RestoreCloseoutItem()'><b>Autodesk_RestoreCloseoutItem</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutItemTest</td>
+<td></td>
+<td>4</td>
+<td>AutodeskClassesTest.AutodeskCloseoutItemTest@f627d13</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskPlannerTest.Autodesk_DeleteTask()'><b>Autodesk_DeleteTask</b><br>Test class: AutodeskClassesTest.AutodeskPlannerTest</td>
+<td></td>
+<td>11</td>
+<td>AutodeskClassesTest.AutodeskPlannerTest@748741cb</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin2Test.CreateAssetCustomField()'><b>CreateAssetCustomField</b><br>Test class: CompanyLevelClassesTest.Admin2Test</td>
+<td></td>
+<td>27</td>
+<td>CompanyLevelClassesTest.Admin2Test@7f284218</td></tr>
+<tr>
+<td title='NotConnectClassesTest.WarrantyTest.closeWarrantyTicket()'><b>closeWarrantyTicket</b><br>Test class: NotConnectClassesTest.WarrantyTest</td>
+<td></td>
+<td>32</td>
+<td>NotConnectClassesTest.WarrantyTest@723e88f9</td></tr>
+<tr>
+<td title='NotConnectClassesTest.specificationTest.DeleteSpecification()'><b>DeleteSpecification</b><br>Test class: NotConnectClassesTest.specificationTest</td>
+<td></td>
+<td>13</td>
+<td>NotConnectClassesTest.specificationTest@4ea5b703</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskValidateSyncDataTest.AutodeskSubmittalsValidate()'><b>AutodeskSubmittalsValidate</b><br>Test class: AutodeskClassesTest.AutodeskValidateSyncDataTest</td>
+<td></td>
+<td>40</td>
+<td>AutodeskClassesTest.AutodeskValidateSyncDataTest@6ea2bc93</td></tr>
+<tr>
+<td title='NotConnectClassesTest.SettingTest.upadteCloseoutType()'><b>upadteCloseoutType</b><br>Test class: NotConnectClassesTest.SettingTest</td>
+<td></td>
+<td>13</td>
+<td>NotConnectClassesTest.SettingTest@5f0fd5a0</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.LoginTest.LoginWithWrongEmail()'><b>LoginWithWrongEmail</b><br>Test class: CompanyLevelClassesTest.LoginTest</td>
+<td></td>
+<td>19</td>
+<td>CompanyLevelClassesTest.LoginTest@239105a8</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin1Test.EditWarrantyNotificationSetting()'><b>EditWarrantyNotificationSetting</b><br>Test class: CompanyLevelClassesTest.Admin1Test</td>
+<td></td>
+<td>7</td>
+<td>CompanyLevelClassesTest.Admin1Test@4d6025c5</td></tr>
+<tr>
+<td title='NotConnectClassesTest.PlannerTest.editChecklist()'><b>editChecklist</b><br>Test class: NotConnectClassesTest.PlannerTest</td>
+<td></td>
+<td>8</td>
+<td>NotConnectClassesTest.PlannerTest@64e7619d</td></tr>
+<tr>
+<td title='NotConnectClassesTest.SettingTest.createPhase()'><b>createPhase</b><br>Test class: NotConnectClassesTest.SettingTest</td>
+<td></td>
+<td>18</td>
+<td>NotConnectClassesTest.SettingTest@5f0fd5a0</td></tr>
+<tr>
+<td title='NotConnectClassesTest.AssetsTest.editAsset()'><b>editAsset</b><br>Test class: NotConnectClassesTest.AssetsTest</td>
+<td></td>
+<td>15</td>
+<td>NotConnectClassesTest.AssetsTest@4f4c4b1a</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin1Test.EnableCloseoutNotificationSetting()'><b>EnableCloseoutNotificationSetting</b><br>Test class: CompanyLevelClassesTest.Admin1Test</td>
+<td></td>
+<td>5</td>
+<td>CompanyLevelClassesTest.Admin1Test@4d6025c5</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_BulkDeleteWarranties()'><b>Autodesk_BulkDeleteWarranties</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td></td>
+<td>13</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_ResumeWarrantyTicket()'><b>Autodesk_ResumeWarrantyTicket</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td></td>
+<td>5</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_BulkCloseWarranty()'><b>Autodesk_BulkCloseWarranty</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td></td>
+<td>13</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest.Autodesk_UpdateCloseoutItem__DynamicType()'><b>Autodesk_UpdateCloseoutItem__DynamicType</b><br>Test class: AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest</td>
+<td></td>
+<td>42</td>
+<td>AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest@352ff4da</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.MyProfileTest.EditMyProfile()'><b>EditMyProfile</b><br>Test class: CompanyLevelClassesTest.MyProfileTest</td>
+<td></td>
+<td>40</td>
+<td>CompanyLevelClassesTest.MyProfileTest@37911f88</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutSubTypeTest.CreateCloseoutItem_CloseoutSubType()'><b>CreateCloseoutItem_CloseoutSubType</b><br>Test class: NotConnectClassesTest.CloseoutSubTypeTest</td>
+<td></td>
+<td>53</td>
+<td>NotConnectClassesTest.CloseoutSubTypeTest@3fa247d1</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutSubTypeTest.Autodesk_AddComments_CloseoutSubType()'><b>Autodesk_AddComments_CloseoutSubType</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutSubTypeTest</td>
+<td></td>
+<td>7</td>
+<td>AutodeskClassesTest.AutodeskCloseoutSubTypeTest@4e928fbf</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutTest.BulkEditCloseoutItem()'><b>BulkEditCloseoutItem</b><br>Test class: NotConnectClassesTest.CloseoutTest</td>
+<td></td>
+<td>8</td>
+<td>NotConnectClassesTest.CloseoutTest@2a7ed1f</td></tr>
+<tr>
+<td title='NotConnectClassesTest.WarrantyTest.BulkDeleteWarranties()'><b>BulkDeleteWarranties</b><br>Test class: NotConnectClassesTest.WarrantyTest</td>
+<td></td>
+<td>13</td>
+<td>NotConnectClassesTest.WarrantyTest@723e88f9</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutItemTest.Autodesk_BulkPermanentDeleteCloseoutItem()'><b>Autodesk_BulkPermanentDeleteCloseoutItem</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutItemTest</td>
+<td></td>
+<td>8</td>
+<td>AutodeskClassesTest.AutodeskCloseoutItemTest@f627d13</td></tr>
+<tr>
+<td title='NotConnectClassesTest.SettingTest.createCloseoutType()'><b>createCloseoutType</b><br>Test class: NotConnectClassesTest.SettingTest</td>
+<td></td>
+<td>36</td>
+<td>NotConnectClassesTest.SettingTest@5f0fd5a0</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.UserDirectoryTest.editUser()'><b>editUser</b><br>Test class: CompanyLevelClassesTest.UserDirectoryTest</td>
+<td></td>
+<td>5</td>
+<td>CompanyLevelClassesTest.UserDirectoryTest@6f1c29b7</td></tr>
+<tr>
+<td title='NotConnectClassesTest.AssetsTest.createAsset()'><b>createAsset</b><br>Test class: NotConnectClassesTest.AssetsTest</td>
+<td></td>
+<td>66</td>
+<td>NotConnectClassesTest.AssetsTest@4f4c4b1a</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskValidateSyncDataTest.AutodeskDrawingsValidate()'><b>AutodeskDrawingsValidate</b><br>Test class: AutodeskClassesTest.AutodeskValidateSyncDataTest</td>
+<td></td>
+<td>51</td>
+<td>AutodeskClassesTest.AutodeskValidateSyncDataTest@6ea2bc93</td></tr>
+<tr>
+<td title='NotConnectClassesTest.DynamicCloseoutTypeTest.ApproveCloseoutItem_DynamicType()'><b>ApproveCloseoutItem_DynamicType</b><br>Test class: NotConnectClassesTest.DynamicCloseoutTypeTest</td>
+<td></td>
+<td>47</td>
+<td>NotConnectClassesTest.DynamicCloseoutTypeTest@2cb2fc20</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutTest.deleteCloseoutItem()'><b>deleteCloseoutItem</b><br>Test class: NotConnectClassesTest.CloseoutTest</td>
+<td></td>
+<td>5</td>
+<td>NotConnectClassesTest.CloseoutTest@2a7ed1f</td></tr>
+<tr>
+<td title='NotConnectClassesTest.WarrantyTest.AAddWorkFlowTemplate()'><b>AAddWorkFlowTemplate</b><br>Test class: NotConnectClassesTest.WarrantyTest</td>
+<td></td>
+<td>50</td>
+<td>NotConnectClassesTest.WarrantyTest@723e88f9</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskPlannerTest.Autodesk_createChecklist()'><b>Autodesk_createChecklist</b><br>Test class: AutodeskClassesTest.AutodeskPlannerTest</td>
+<td></td>
+<td>55</td>
+<td>AutodeskClassesTest.AutodeskPlannerTest@748741cb</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskAssetTest.createAsset()'><b>createAsset</b><br>Test class: AutodeskClassesTest.AutodeskAssetTest</td>
+<td></td>
+<td>63</td>
+<td>AutodeskClassesTest.AutodeskAssetTest@3224a577</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutSubTypeTest.RejectCloseoutItem_CloseoutSubType()'><b>RejectCloseoutItem_CloseoutSubType</b><br>Test class: NotConnectClassesTest.CloseoutSubTypeTest</td>
+<td></td>
+<td>8</td>
+<td>NotConnectClassesTest.CloseoutSubTypeTest@3fa247d1</td></tr>
+<tr>
+<td title='NotConnectClassesTest.PlannerTest.CommentsTasks()'><b>CommentsTasks</b><br>Test class: NotConnectClassesTest.PlannerTest</td>
+<td></td>
+<td>10</td>
+<td>NotConnectClassesTest.PlannerTest@64e7619d</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.LoginTest.LoginWithWrongPassword()'><b>LoginWithWrongPassword</b><br>Test class: CompanyLevelClassesTest.LoginTest</td>
+<td></td>
+<td>6</td>
+<td>CompanyLevelClassesTest.LoginTest@239105a8</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin1Test.DeleteWarrantyCustomField()'><b>DeleteWarrantyCustomField</b><br>Test class: CompanyLevelClassesTest.Admin1Test</td>
+<td></td>
+<td>14</td>
+<td>CompanyLevelClassesTest.Admin1Test@4d6025c5</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutSubTypeTest.Autodesk_UpdateCloseoutItem_CloseoutSubType()'><b>Autodesk_UpdateCloseoutItem_CloseoutSubType</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutSubTypeTest</td>
+<td></td>
+<td>41</td>
+<td>AutodeskClassesTest.AutodeskCloseoutSubTypeTest@4e928fbf</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskSettingtest.Autodesk_deleteCloseoutType()'><b>Autodesk_deleteCloseoutType</b><br>Test class: AutodeskClassesTest.AutodeskSettingtest</td>
+<td></td>
+<td>13</td>
+<td>AutodeskClassesTest.AutodeskSettingtest@3e44f2a5</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.UserDirectoryTest.deleteUser()'><b>deleteUser</b><br>Test class: CompanyLevelClassesTest.UserDirectoryTest</td>
+<td></td>
+<td>7</td>
+<td>CompanyLevelClassesTest.UserDirectoryTest@6f1c29b7</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_PermanentDeleteWarranty()'><b>Autodesk_PermanentDeleteWarranty</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td></td>
+<td>9</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskPlannerTest.Autodesk_createTask()'><b>Autodesk_createTask</b><br>Test class: AutodeskClassesTest.AutodeskPlannerTest</td>
+<td></td>
+<td>15</td>
+<td>AutodeskClassesTest.AutodeskPlannerTest@748741cb</td></tr>
+<tr>
+<td title='NotConnectClassesTest.PlannerTest.UpdateTask()'><b>UpdateTask</b><br>Test class: NotConnectClassesTest.PlannerTest</td>
+<td></td>
+<td>8</td>
+<td>NotConnectClassesTest.PlannerTest@64e7619d</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutItemTest.Autodesk_AddComments()'><b>Autodesk_AddComments</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutItemTest</td>
+<td></td>
+<td>8</td>
+<td>AutodeskClassesTest.AutodeskCloseoutItemTest@f627d13</td></tr>
+<tr>
+<td title='NotConnectClassesTest.PlannerTest.commentsChecklist()'><b>commentsChecklist</b><br>Test class: NotConnectClassesTest.PlannerTest</td>
+<td></td>
+<td>11</td>
+<td>NotConnectClassesTest.PlannerTest@64e7619d</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CustomRoleTest.Autodesk_CreateCustomRole()'><b>Autodesk_CreateCustomRole</b><br>Test class: NotConnectClassesTest.CustomRoleTest</td>
+<td></td>
+<td>77</td>
+<td>NotConnectClassesTest.CustomRoleTest@495ee280</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin2Test.DeleteChecklistTemplate()'><b>DeleteChecklistTemplate</b><br>Test class: CompanyLevelClassesTest.Admin2Test</td>
+<td></td>
+<td>11</td>
+<td>CompanyLevelClassesTest.Admin2Test@7f284218</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin1Test.DeleteCloseoutNotificationSetting()'><b>DeleteCloseoutNotificationSetting</b><br>Test class: CompanyLevelClassesTest.Admin1Test</td>
+<td></td>
+<td>8</td>
+<td>CompanyLevelClassesTest.Admin1Test@4d6025c5</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin1Test.EditCloseoutNotificationSetting()'><b>EditCloseoutNotificationSetting</b><br>Test class: CompanyLevelClassesTest.Admin1Test</td>
+<td></td>
+<td>7</td>
+<td>CompanyLevelClassesTest.Admin1Test@4d6025c5</td></tr>
+<tr>
+<td title='NotConnectClassesTest.DynamicCloseoutTypeTest.UpdateCloseoutItem__DynamicType()'><b>UpdateCloseoutItem__DynamicType</b><br>Test class: NotConnectClassesTest.DynamicCloseoutTypeTest</td>
+<td></td>
+<td>42</td>
+<td>NotConnectClassesTest.DynamicCloseoutTypeTest@2cb2fc20</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutItemTest.Autodesk_BulkDeleteCloseoutItem()'><b>Autodesk_BulkDeleteCloseoutItem</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutItemTest</td>
+<td></td>
+<td>8</td>
+<td>AutodeskClassesTest.AutodeskCloseoutItemTest@f627d13</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutSubTypeTest.Autodesk_ApproveCloseoutItem_CloseoutSubType()'><b>Autodesk_ApproveCloseoutItem_CloseoutSubType</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutSubTypeTest</td>
+<td></td>
+<td>48</td>
+<td>AutodeskClassesTest.AutodeskCloseoutSubTypeTest@4e928fbf</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskSettingtest.Autodesk_createPhase()'><b>Autodesk_createPhase</b><br>Test class: AutodeskClassesTest.AutodeskSettingtest</td>
+<td></td>
+<td>18</td>
+<td>AutodeskClassesTest.AutodeskSettingtest@3e44f2a5</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.LoginTest.VerifyLogout()'><b>VerifyLogout</b><br>Test class: CompanyLevelClassesTest.LoginTest</td>
+<td></td>
+<td>4</td>
+<td>CompanyLevelClassesTest.LoginTest@239105a8</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskSettingtest.Autodesk_upadteCloseoutType()'><b>Autodesk_upadteCloseoutType</b><br>Test class: AutodeskClassesTest.AutodeskSettingtest</td>
+<td></td>
+<td>13</td>
+<td>AutodeskClassesTest.AutodeskSettingtest@3e44f2a5</td></tr>
+<tr>
+<td title='NotConnectClassesTest.DynamicCloseoutTypeTest.CreateCloseoutItem_DynamicType()'><b>CreateCloseoutItem_DynamicType</b><br>Test class: NotConnectClassesTest.DynamicCloseoutTypeTest</td>
+<td></td>
+<td>68</td>
+<td>NotConnectClassesTest.DynamicCloseoutTypeTest@2cb2fc20</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin1Test.EditWarrantyCustomField()'><b>EditWarrantyCustomField</b><br>Test class: CompanyLevelClassesTest.Admin1Test</td>
+<td></td>
+<td>7</td>
+<td>CompanyLevelClassesTest.Admin1Test@4d6025c5</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin1Test.DisableCloseoutNotificationSetting()'><b>DisableCloseoutNotificationSetting</b><br>Test class: CompanyLevelClassesTest.Admin1Test</td>
+<td></td>
+<td>5</td>
+<td>CompanyLevelClassesTest.Admin1Test@4d6025c5</td></tr>
+<tr>
+<td title='NotConnectClassesTest.WarrantyTest.SuspendWarrantyTicket()'><b>SuspendWarrantyTicket</b><br>Test class: NotConnectClassesTest.WarrantyTest</td>
+<td></td>
+<td>8</td>
+<td>NotConnectClassesTest.WarrantyTest@723e88f9</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutTest.BulkPermanentDeleteCloseoutItem()'><b>BulkPermanentDeleteCloseoutItem</b><br>Test class: NotConnectClassesTest.CloseoutTest</td>
+<td></td>
+<td>8</td>
+<td>NotConnectClassesTest.CloseoutTest@2a7ed1f</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin2Test.EditChecklistTemplate()'><b>EditChecklistTemplate</b><br>Test class: CompanyLevelClassesTest.Admin2Test</td>
+<td></td>
+<td>6</td>
+<td>CompanyLevelClassesTest.Admin2Test@7f284218</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutTest.UpdateCloseoutItem()'><b>UpdateCloseoutItem</b><br>Test class: NotConnectClassesTest.CloseoutTest</td>
+<td></td>
+<td>40</td>
+<td>NotConnectClassesTest.CloseoutTest@2a7ed1f</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutSubTypeTest.ApproveCloseoutItem_CloseoutSubType()'><b>ApproveCloseoutItem_CloseoutSubType</b><br>Test class: NotConnectClassesTest.CloseoutSubTypeTest</td>
+<td></td>
+<td>48</td>
+<td>NotConnectClassesTest.CloseoutSubTypeTest@3fa247d1</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest.Autodesk_AddComments_DynamicType()'><b>Autodesk_AddComments_DynamicType</b><br>Test class: AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest</td>
+<td></td>
+<td>15</td>
+<td>AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest@352ff4da</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskValidateSyncDataTest.AutodeskRFIValidate()'><b>AutodeskRFIValidate</b><br>Test class: AutodeskClassesTest.AutodeskValidateSyncDataTest</td>
+<td></td>
+<td>12</td>
+<td>AutodeskClassesTest.AutodeskValidateSyncDataTest@6ea2bc93</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutItemTest.Autodesk_BulkEditCloseoutItem()'><b>Autodesk_BulkEditCloseoutItem</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutItemTest</td>
+<td></td>
+<td>8</td>
+<td>AutodeskClassesTest.AutodeskCloseoutItemTest@f627d13</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskResyncProjectTest.AutodeskProjectResync()'><b>AutodeskProjectResync</b><br>Test class: AutodeskClassesTest.AutodeskResyncProjectTest</td>
+<td></td>
+<td>159</td>
+<td>AutodeskClassesTest.AutodeskResyncProjectTest@4fa1c212</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_AddWorkFlowTemplate()'><b>Autodesk_AddWorkFlowTemplate</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td></td>
+<td>54</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
+<tr>
+<td title='NotConnectClassesTest.WarrantyTest.PermanentDeleteWarranty()'><b>PermanentDeleteWarranty</b><br>Test class: NotConnectClassesTest.WarrantyTest</td>
+<td></td>
+<td>9</td>
+<td>NotConnectClassesTest.WarrantyTest@723e88f9</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest.Autodesk_deleteCloseoutItem_DynamicType()'><b>Autodesk_deleteCloseoutItem_DynamicType</b><br>Test class: AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest</td>
+<td></td>
+<td>25</td>
+<td>AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest@352ff4da</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_CreateWarrantyTicket()'><b>Autodesk_CreateWarrantyTicket</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td></td>
+<td>26</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
+<tr>
+<td title='NotConnectClassesTest.WarrantyTest.ResumeWarrantyTicket()'><b>ResumeWarrantyTicket</b><br>Test class: NotConnectClassesTest.WarrantyTest</td>
+<td></td>
+<td>5</td>
+<td>NotConnectClassesTest.WarrantyTest@723e88f9</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin1Test.CreateWarrantyCustomField()'><b>CreateWarrantyCustomField</b><br>Test class: CompanyLevelClassesTest.Admin1Test</td>
+<td></td>
+<td>31</td>
+<td>CompanyLevelClassesTest.Admin1Test@4d6025c5</td></tr>
+<tr>
+<td title='NotConnectClassesTest.SettingTest.deleteCloseoutType()'><b>deleteCloseoutType</b><br>Test class: NotConnectClassesTest.SettingTest</td>
+<td></td>
+<td>13</td>
+<td>NotConnectClassesTest.SettingTest@5f0fd5a0</td></tr>
+<tr>
+<td title='NotConnectClassesTest.WarrantyTest.createWarrantyTicket()'><b>createWarrantyTicket</b><br>Test class: NotConnectClassesTest.WarrantyTest</td>
+<td></td>
+<td>26</td>
+<td>NotConnectClassesTest.WarrantyTest@723e88f9</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutItemTest.Autodesk_UpdateCloseoutItem()'><b>Autodesk_UpdateCloseoutItem</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutItemTest</td>
+<td></td>
+<td>41</td>
+<td>AutodeskClassesTest.AutodeskCloseoutItemTest@f627d13</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin2Test.CreateChecklistTemplate()'><b>CreateChecklistTemplate</b><br>Test class: CompanyLevelClassesTest.Admin2Test</td>
+<td></td>
+<td>6</td>
+<td>CompanyLevelClassesTest.Admin2Test@7f284218</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.MyProfileTest.EnableNotifications()'><b>EnableNotifications</b><br>Test class: CompanyLevelClassesTest.MyProfileTest</td>
+<td></td>
+<td>8</td>
+<td>CompanyLevelClassesTest.MyProfileTest@37911f88</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.LoginTest.LoginWithValidCredentials()'><b>LoginWithValidCredentials</b><br>Test class: CompanyLevelClassesTest.LoginTest</td>
+<td></td>
+<td>10</td>
+<td>CompanyLevelClassesTest.LoginTest@239105a8</td></tr>
+<tr>
+<td title='NotConnectClassesTest.WarrantyTest.BulkCloseWarranty()'><b>BulkCloseWarranty</b><br>Test class: NotConnectClassesTest.WarrantyTest</td>
+<td></td>
+<td>14</td>
+<td>NotConnectClassesTest.WarrantyTest@723e88f9</td></tr>
+<tr>
+<td title='NotConnectClassesTest.WarrantyTest.BulkPermanentDeleteWarranties()'><b>BulkPermanentDeleteWarranties</b><br>Test class: NotConnectClassesTest.WarrantyTest</td>
+<td></td>
+<td>24</td>
+<td>NotConnectClassesTest.WarrantyTest@723e88f9</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin2Test.DeleteAssetCustomField()'><b>DeleteAssetCustomField</b><br>Test class: CompanyLevelClassesTest.Admin2Test</td>
+<td></td>
+<td>9</td>
+<td>CompanyLevelClassesTest.Admin2Test@7f284218</td></tr>
+<tr>
+<td title='NotConnectClassesTest.WarrantyTest.ImportWarrantyTickets()'><b>ImportWarrantyTickets</b><br>Test class: NotConnectClassesTest.WarrantyTest</td>
+<td></td>
+<td>6</td>
+<td>NotConnectClassesTest.WarrantyTest@723e88f9</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskPlannerTest.Autodesk_UpdateTask()'><b>Autodesk_UpdateTask</b><br>Test class: AutodeskClassesTest.AutodeskPlannerTest</td>
+<td></td>
+<td>8</td>
+<td>AutodeskClassesTest.AutodeskPlannerTest@748741cb</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest.Autodesk_CreateCloseoutItem_DynamicType()'><b>Autodesk_CreateCloseoutItem_DynamicType</b><br>Test class: AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest</td>
+<td></td>
+<td>77</td>
+<td>AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest@352ff4da</td></tr>
+<tr>
+<td title='NotConnectClassesTest.ProjectsTest.Projects()'><b>Projects</b><br>Test class: NotConnectClassesTest.ProjectsTest</td>
+<td></td>
+<td>40</td>
+<td>NotConnectClassesTest.ProjectsTest@407a7f2a</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskSettingtest.Autodesk_deletePhase()'><b>Autodesk_deletePhase</b><br>Test class: AutodeskClassesTest.AutodeskSettingtest</td>
+<td></td>
+<td>7</td>
+<td>AutodeskClassesTest.AutodeskSettingtest@3e44f2a5</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutItemTest.Autodesk_CreateCloseoutItem()'><b>Autodesk_CreateCloseoutItem</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutItemTest</td>
+<td></td>
+<td>10</td>
+<td>AutodeskClassesTest.AutodeskCloseoutItemTest@f627d13</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutSubTypeTest.Autodesk_deleteCloseoutItem_CloseoutSubType()'><b>Autodesk_deleteCloseoutItem_CloseoutSubType</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutSubTypeTest</td>
+<td></td>
+<td>5</td>
+<td>AutodeskClassesTest.AutodeskCloseoutSubTypeTest@4e928fbf</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_BulkPermanentDeleteWarranties()'><b>Autodesk_BulkPermanentDeleteWarranties</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td></td>
+<td>24</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
+<tr>
+<td title='NotConnectClassesTest.specificationTest.UploadSpecification()'><b>UploadSpecification</b><br>Test class: NotConnectClassesTest.specificationTest</td>
+<td></td>
+<td>19</td>
+<td>NotConnectClassesTest.specificationTest@4ea5b703</td></tr>
+<tr>
+<td title='NotConnectClassesTest.DynamicCloseoutTypeTest.AddComments_DynamicType()'><b>AddComments_DynamicType</b><br>Test class: NotConnectClassesTest.DynamicCloseoutTypeTest</td>
+<td></td>
+<td>7</td>
+<td>NotConnectClassesTest.DynamicCloseoutTypeTest@2cb2fc20</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutSubTypeTest.Autodesk_CreateCloseoutItem_CloseoutSubType()'><b>Autodesk_CreateCloseoutItem_CloseoutSubType</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutSubTypeTest</td>
+<td></td>
+<td>77</td>
+<td>AutodeskClassesTest.AutodeskCloseoutSubTypeTest@4e928fbf</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskSettingtest.Autodesk_createCloseoutType()'><b>Autodesk_createCloseoutType</b><br>Test class: AutodeskClassesTest.AutodeskSettingtest</td>
+<td></td>
+<td>37</td>
+<td>AutodeskClassesTest.AutodeskSettingtest@3e44f2a5</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.UserDirectoryTest.UserDirectary()'><b>UserDirectary</b><br>Test class: CompanyLevelClassesTest.UserDirectoryTest</td>
+<td></td>
+<td>18</td>
+<td>CompanyLevelClassesTest.UserDirectoryTest@6f1c29b7</td></tr>
+<tr>
+<td title='NotConnectClassesTest.SettingTest.updatePhase()'><b>updatePhase</b><br>Test class: NotConnectClassesTest.SettingTest</td>
+<td></td>
+<td>4</td>
+<td>NotConnectClassesTest.SettingTest@5f0fd5a0</td></tr>
+<tr>
+<td title='NotConnectClassesTest.ProjectsTest.RestoreProject()'><b>RestoreProject</b><br>Test class: NotConnectClassesTest.ProjectsTest</td>
+<td></td>
+<td>16</td>
+<td>NotConnectClassesTest.ProjectsTest@407a7f2a</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.LoginTest.ForgotPasswordWithRegisteredEmail()'><b>ForgotPasswordWithRegisteredEmail</b><br>Test class: CompanyLevelClassesTest.LoginTest</td>
+<td></td>
+<td>14</td>
+<td>CompanyLevelClassesTest.LoginTest@239105a8</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutSubTypeTest.UpdateCloseoutItem_CloseoutSubType()'><b>UpdateCloseoutItem_CloseoutSubType</b><br>Test class: NotConnectClassesTest.CloseoutSubTypeTest</td>
+<td></td>
+<td>41</td>
+<td>NotConnectClassesTest.CloseoutSubTypeTest@3fa247d1</td></tr>
+<tr>
+<td title='NotConnectClassesTest.PlannerTest.DeleteTask()'><b>DeleteTask</b><br>Test class: NotConnectClassesTest.PlannerTest</td>
+<td></td>
+<td>10</td>
+<td>NotConnectClassesTest.PlannerTest@64e7619d</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCloseoutItemTest.Autodesk_ImportCloseoutItems()'><b>Autodesk_ImportCloseoutItems</b><br>Test class: AutodeskClassesTest.AutodeskCloseoutItemTest</td>
+<td></td>
+<td>43</td>
+<td>AutodeskClassesTest.AutodeskCloseoutItemTest@f627d13</td></tr>
+<tr>
+<td title='NotConnectClassesTest.specificationTest.AddSpecification()'><b>AddSpecification</b><br>Test class: NotConnectClassesTest.specificationTest</td>
+<td></td>
+<td>28</td>
+<td>NotConnectClassesTest.specificationTest@4ea5b703</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.LoginTest.ForgotPasswordWithUnregisteredEmail()'><b>ForgotPasswordWithUnregisteredEmail</b><br>Test class: CompanyLevelClassesTest.LoginTest</td>
+<td></td>
+<td>9</td>
+<td>CompanyLevelClassesTest.LoginTest@239105a8</td></tr>
+<tr>
+<td title='NotConnectClassesTest.WarrantyTest.UpdateWarrantyTicket()'><b>UpdateWarrantyTicket</b><br>Test class: NotConnectClassesTest.WarrantyTest</td>
+<td></td>
+<td>29</td>
+<td>NotConnectClassesTest.WarrantyTest@723e88f9</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_CloseWarrantyTicket()'><b>Autodesk_CloseWarrantyTicket</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td></td>
+<td>33</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin1Test.CreateCloseoutNotificationSetting()'><b>CreateCloseoutNotificationSetting</b><br>Test class: CompanyLevelClassesTest.Admin1Test</td>
+<td></td>
+<td>5</td>
+<td>CompanyLevelClassesTest.Admin1Test@4d6025c5</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskPlannerTest.Autodesk_editChecklist()'><b>Autodesk_editChecklist</b><br>Test class: AutodeskClassesTest.AutodeskPlannerTest</td>
+<td></td>
+<td>22</td>
+<td>AutodeskClassesTest.AutodeskPlannerTest@748741cb</td></tr>
+<tr>
+<td title='NotConnectClassesTest.WarrantyTest.EditWorkflowtemplate()'><b>EditWorkflowtemplate</b><br>Test class: NotConnectClassesTest.WarrantyTest</td>
+<td></td>
+<td>5</td>
+<td>NotConnectClassesTest.WarrantyTest@723e88f9</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CustomRoleTest.Autodesk_RemoveCustumRole()'><b>Autodesk_RemoveCustumRole</b><br>Test class: NotConnectClassesTest.CustomRoleTest</td>
+<td></td>
+<td>12</td>
+<td>NotConnectClassesTest.CustomRoleTest@495ee280</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.MyProfileTest.ChangePassword()'><b>ChangePassword</b><br>Test class: CompanyLevelClassesTest.MyProfileTest</td>
+<td></td>
+<td>14</td>
+<td>CompanyLevelClassesTest.MyProfileTest@37911f88</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskCustomRoleTest.Autodesk_CreateCustomRole()'><b>Autodesk_CreateCustomRole</b><br>Test class: AutodeskClassesTest.AutodeskCustomRoleTest</td>
+<td></td>
+<td>55</td>
+<td>AutodeskClassesTest.AutodeskCustomRoleTest@295cf707</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskPlannerTest.Autodesk_commentsChecklist()'><b>Autodesk_commentsChecklist</b><br>Test class: AutodeskClassesTest.AutodeskPlannerTest</td>
+<td></td>
+<td>24</td>
+<td>AutodeskClassesTest.AutodeskPlannerTest@748741cb</td></tr>
+<tr>
+<td title='CompanyLevelClassesTest.Admin1Test.EnableWarrantyNotificationSetting()'><b>EnableWarrantyNotificationSetting</b><br>Test class: CompanyLevelClassesTest.Admin1Test</td>
+<td></td>
+<td>5</td>
+<td>CompanyLevelClassesTest.Admin1Test@4d6025c5</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutTest.CreateCloseoutItem()'><b>CreateCloseoutItem</b><br>Test class: NotConnectClassesTest.CloseoutTest</td>
+<td></td>
+<td>9</td>
+<td>NotConnectClassesTest.CloseoutTest@2a7ed1f</td></tr>
+<tr>
+<td title='NotConnectClassesTest.DynamicCloseoutTypeTest.deleteCloseoutItem_DynamicType()'><b>deleteCloseoutItem_DynamicType</b><br>Test class: NotConnectClassesTest.DynamicCloseoutTypeTest</td>
+<td></td>
+<td>26</td>
+<td>NotConnectClassesTest.DynamicCloseoutTypeTest@2cb2fc20</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskAssetTest.deleteAsset()'><b>deleteAsset</b><br>Test class: AutodeskClassesTest.AutodeskAssetTest</td>
+<td></td>
+<td>10</td>
+<td>AutodeskClassesTest.AutodeskAssetTest@3224a577</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_EditWorkflowtemplate()'><b>Autodesk_EditWorkflowtemplate</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td></td>
+<td>5</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutTest.ImportCloseoutItems()'><b>ImportCloseoutItems</b><br>Test class: NotConnectClassesTest.CloseoutTest</td>
+<td></td>
+<td>46</td>
+<td>NotConnectClassesTest.CloseoutTest@2a7ed1f</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CustomRoleTest.Autodesk_VerifyNewAddedRole()'><b>Autodesk_VerifyNewAddedRole</b><br>Test class: NotConnectClassesTest.CustomRoleTest</td>
+<td></td>
+<td>19</td>
+<td>NotConnectClassesTest.CustomRoleTest@495ee280</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_SuspendWarrantyTicket()'><b>Autodesk_SuspendWarrantyTicket</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td></td>
+<td>8</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-skipped'>
 <tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
@@ -444,16 +1415,16 @@ Session ID: f767de52eb1c99469d4c9a5c3922a3d7
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='CloseoutPro.NotConnect.SettingTest.upadteCloseoutType()'><b>upadteCloseoutType</b><br>Test class: CloseoutPro.NotConnect.SettingTest</td>
-<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.fa.fa-pencil.text-primary&quot;}
-  (Session info: chrome=148.0.7778.179)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+<td title='AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_UploadSpecification()'><b>Autodesk_UploadSpecification</b><br>Test class: AutodeskClassesTest.Autodesk_SpecificationTest</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;div class=&quot;card&quot; id=&quot;menu13&quot;&gt;...&lt;/div&gt; is not clickable at point (34, 217). Other element would receive the click: &lt;div _ngcontent-hjm-c476=&quot;&quot; id=&quot;addCustomSpecificationType&quot; role=&quot;dialog&quot; aria-labelledby=&quot;modal-primary-label&quot; data-keyboard=&quot;false&quot; data-backdrop=&quot;static&quot; class=&quot;modal fade show&quot; style=&quot;padding: 0px; top: 10%; display: block;&quot; aria-modal=&quot;true&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=157.0.8103.79)
 Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [f767de52eb1c99469d4c9a5c3922a3d7, findElement {using=css selector, value=.fa.fa-pencil.text-primary}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57130}, goog:processID: 20836, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57130/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f767de52eb1c99469d4c9a5c3922a3d7
+Command: [cf6d95e431c1d999fe7f980d7e618a53, clickElement {id=f.0BC2468175122605C6DFC252B7E335BB.d.EF8E7E9753A37E6D82948FF7366A5C8A.e.780}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63409}, goog:processID: 19320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63409/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (cf6d95e431c1d999fe7f980d7e618a53)] -&gt; id: menu13]
+Session ID: cf6d95e431c1d999fe7f980d7e618a53
 	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
@@ -461,23 +1432,21 @@ Session ID: f767de52eb1c99469d4c9a5c3922a3d7
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
-	at CloseoutPro.NotConnect.SettingPage.updateCloseoutType(SettingPage.java:56)
-	at CloseoutPro.NotConnect.SettingTest.upadteCloseoutType(SettingTest.java:78)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at NotConnectClassesPage.specificationPage.addSpecification(specificationPage.java:32)
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_UploadSpecification(Autodesk_SpecificationTest.java:95)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1898324000", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1898324000'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.fa.fa-pencil.text-primary&quot;}
-  (Session info: chrome=148.0.7778.179)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace997646246", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace997646246'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;div class=&quot;card&quot; id=&quot;menu13&quot;&gt;...&lt;/div&gt; is not clickable at point (34, 217). Other element would receive the click: &lt;div _ngcontent-hjm-c476=&quot;&quot; id=&quot;addCustomSpecificationType&quot; role=&quot;dialog&quot; aria-labelledby=&quot;modal-primary-label&quot; data-keyboard=&quot;false&quot; data-backdrop=&quot;static&quot; class=&quot;modal fade show&quot; style=&quot;padding: 0px; top: 10%; display: block;&quot; aria-modal=&quot;true&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=157.0.8103.79)
 Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [f767de52eb1c99469d4c9a5c3922a3d7, findElement {using=css selector, value=.fa.fa-pencil.text-primary}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57130}, goog:processID: 20836, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57130/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f767de52eb1c99469d4c9a5c3922a3d7
+Command: [cf6d95e431c1d999fe7f980d7e618a53, clickElement {id=f.0BC2468175122605C6DFC252B7E335BB.d.EF8E7E9753A37E6D82948FF7366A5C8A.e.780}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63409}, goog:processID: 19320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63409/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (cf6d95e431c1d999fe7f980d7e618a53)] -&gt; id: menu13]
+Session ID: cf6d95e431c1d999fe7f980d7e618a53
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -488,12 +1457,10 @@ Session ID: f767de52eb1c99469d4c9a5c3922a3d7
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
-	at CloseoutPro.NotConnect.SettingPage.updateCloseoutType(SettingPage.java:56)
-	at CloseoutPro.NotConnect.SettingTest.upadteCloseoutType(SettingTest.java:78)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at NotConnectClassesPage.specificationPage.addSpecification(specificationPage.java:32)
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_UploadSpecification(Autodesk_SpecificationTest.java:95)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -521,19 +1488,19 @@ Session ID: f767de52eb1c99469d4c9a5c3922a3d7
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>14</td>
-<td>CloseoutPro.NotConnect.SettingTest@4ee203eb</td></tr>
+<td>6</td>
+<td>AutodeskClassesTest.Autodesk_SpecificationTest@3116c353</td></tr>
 <tr>
-<td title='CloseoutPro.NotConnect.SettingTest.deleteCloseoutType()'><b>deleteCloseoutType</b><br>Test class: CloseoutPro.NotConnect.SettingTest</td>
-<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.fa.fa-trash-o.text-primary&quot;}
-  (Session info: chrome=148.0.7778.179)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_SuspendWarrantyTicket()'><b>Autodesk_SuspendWarrantyTicket</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span _ngcontent-pyl-c545=&quot;&quot;&gt;...&lt;/span&gt; is not clickable at point (1364, 137). Other element would receive the click: &lt;button _ngcontent-pyl-c545=&quot;&quot; title=&quot;Suspend Ticket&quot; class=&quot;btn suspend-btn ng-star-inserted&quot;&gt;...&lt;/button&gt;
+  (Session info: chrome=157.0.8103.79)
 Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [f767de52eb1c99469d4c9a5c3922a3d7, findElement {using=css selector, value=.fa.fa-trash-o.text-primary}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57130}, goog:processID: 20836, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57130/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f767de52eb1c99469d4c9a5c3922a3d7
+Command: [b97669d8c4fe21ad849e6bd4271b1ad6, clickElement {id=f.3300175CC6E041313DE5B681B6064D83.d.B06CA32E62B7C123CAB833ADD3F58E9D.e.1753}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62249}, goog:processID: 27356, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62249/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (b97669d8c4fe21ad849e6bd4271b1ad6)] -&gt; xpath: //span[.=&apos;Suspend Ticket&apos;]]
+Session ID: b97669d8c4fe21ad849e6bd4271b1ad6
 	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
@@ -541,23 +1508,21 @@ Session ID: f767de52eb1c99469d4c9a5c3922a3d7
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
-	at CloseoutPro.NotConnect.SettingPage.deleteCloseoutType(SettingPage.java:69)
-	at CloseoutPro.NotConnect.SettingTest.deleteCloseoutType(SettingTest.java:88)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at AutodeskClassesPage.AutodeskWarrantyPage.suspendWarranty(AutodeskWarrantyPage.java:386)
+	at AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_SuspendWarrantyTicket(AutodeskWarrantyTest.java:156)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace675157849", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace675157849'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.fa.fa-trash-o.text-primary&quot;}
-  (Session info: chrome=148.0.7778.179)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1974321070", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1974321070'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span _ngcontent-pyl-c545=&quot;&quot;&gt;...&lt;/span&gt; is not clickable at point (1364, 137). Other element would receive the click: &lt;button _ngcontent-pyl-c545=&quot;&quot; title=&quot;Suspend Ticket&quot; class=&quot;btn suspend-btn ng-star-inserted&quot;&gt;...&lt;/button&gt;
+  (Session info: chrome=157.0.8103.79)
 Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [f767de52eb1c99469d4c9a5c3922a3d7, findElement {using=css selector, value=.fa.fa-trash-o.text-primary}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57130}, goog:processID: 20836, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57130/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f767de52eb1c99469d4c9a5c3922a3d7
+Command: [b97669d8c4fe21ad849e6bd4271b1ad6, clickElement {id=f.3300175CC6E041313DE5B681B6064D83.d.B06CA32E62B7C123CAB833ADD3F58E9D.e.1753}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62249}, goog:processID: 27356, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62249/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (b97669d8c4fe21ad849e6bd4271b1ad6)] -&gt; xpath: //span[.=&apos;Suspend Ticket&apos;]]
+Session ID: b97669d8c4fe21ad849e6bd4271b1ad6
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -568,12 +1533,10 @@ Session ID: f767de52eb1c99469d4c9a5c3922a3d7
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
-	at CloseoutPro.NotConnect.SettingPage.deleteCloseoutType(SettingPage.java:69)
-	at CloseoutPro.NotConnect.SettingTest.deleteCloseoutType(SettingTest.java:88)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at AutodeskClassesPage.AutodeskWarrantyPage.suspendWarranty(AutodeskWarrantyPage.java:386)
+	at AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_SuspendWarrantyTicket(AutodeskWarrantyTest.java:156)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -601,8 +1564,519 @@ Session ID: f767de52eb1c99469d4c9a5c3922a3d7
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 </pre></div></td>
-<td>13</td>
-<td>CloseoutPro.NotConnect.SettingTest@4ee203eb</td></tr>
+<td>6</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutTest.AddComments()'><b>AddComments</b><br>Test class: NotConnectClassesTest.CloseoutTest</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;button _ngcontent-rje-c593=&quot;&quot; id=&quot;btn-chat&quot; class=&quot;btn btn-primary&quot;&gt;...&lt;/button&gt; is not clickable at point (1468, 648). Other element would receive the click: &lt;div class=&quot;d-flex align-items-center justify-content-center p-2&quot; style=&quot;background-color: #f5f5f5; color: #606062;&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=157.0.8103.79)
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9af75a24a926e124d89c899e0e87ecfd, clickElement {id=f.8B8E996F2D457C4E560B8BC9F78F6EB2.d.BC6ECEB2D7A94F6DD58FF98E9719C9F2.e.1297}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49277}, goog:processID: 15808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49277/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (9af75a24a926e124d89c899e0e87ecfd)] -&gt; xpath: //button[.=&apos; Send &apos;]]
+Session ID: 9af75a24a926e124d89c899e0e87ecfd
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at NotConnectClassesPage.CloseoutPage.enterText(CloseoutPage.java:209)
+	at NotConnectClassesTest.CloseoutTest.AddComments(CloseoutTest.java:257)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace824781215", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace824781215'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;button _ngcontent-rje-c593=&quot;&quot; id=&quot;btn-chat&quot; class=&quot;btn btn-primary&quot;&gt;...&lt;/button&gt; is not clickable at point (1468, 648). Other element would receive the click: &lt;div class=&quot;d-flex align-items-center justify-content-center p-2&quot; style=&quot;background-color: #f5f5f5; color: #606062;&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=157.0.8103.79)
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9af75a24a926e124d89c899e0e87ecfd, clickElement {id=f.8B8E996F2D457C4E560B8BC9F78F6EB2.d.BC6ECEB2D7A94F6DD58FF98E9719C9F2.e.1297}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49277}, goog:processID: 15808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49277/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (9af75a24a926e124d89c899e0e87ecfd)] -&gt; xpath: //button[.=&apos; Send &apos;]]
+Session ID: 9af75a24a926e124d89c899e0e87ecfd
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at NotConnectClassesPage.CloseoutPage.enterText(CloseoutPage.java:209)
+	at NotConnectClassesTest.CloseoutTest.AddComments(CloseoutTest.java:257)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>6</td>
+<td>NotConnectClassesTest.CloseoutTest@2a7ed1f</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutTest.RejectCloseoutItem()'><b>RejectCloseoutItem</b><br>Test class: NotConnectClassesTest.CloseoutTest</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//span[@mattooltip=&apos;Reject&apos;]&quot;}
+  (Session info: chrome=157.0.8103.79)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9af75a24a926e124d89c899e0e87ecfd, findElement {value=//span[@mattooltip=&apos;Reject&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49277}, goog:processID: 15808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49277/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9af75a24a926e124d89c899e0e87ecfd
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at NotConnectClassesPage.CloseoutPage.clickReject(CloseoutPage.java:187)
+	at NotConnectClassesTest.CloseoutTest.RejectCloseoutItem(CloseoutTest.java:236)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace93241065", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace93241065'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//span[@mattooltip=&apos;Reject&apos;]&quot;}
+  (Session info: chrome=157.0.8103.79)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9af75a24a926e124d89c899e0e87ecfd, findElement {value=//span[@mattooltip=&apos;Reject&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49277}, goog:processID: 15808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49277/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9af75a24a926e124d89c899e0e87ecfd
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at NotConnectClassesPage.CloseoutPage.clickReject(CloseoutPage.java:187)
+	at NotConnectClassesTest.CloseoutTest.RejectCloseoutItem(CloseoutTest.java:236)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>10</td>
+<td>NotConnectClassesTest.CloseoutTest@2a7ed1f</td></tr>
+<tr>
+<td title='AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_DeleteSpecification()'><b>Autodesk_DeleteSpecification</b><br>Test class: AutodeskClassesTest.Autodesk_SpecificationTest</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//span[@title=&apos;Delete&apos;]&quot;}
+  (Session info: chrome=157.0.8103.79)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cf6d95e431c1d999fe7f980d7e618a53, findElement {value=//span[@title=&apos;Delete&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63409}, goog:processID: 19320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63409/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cf6d95e431c1d999fe7f980d7e618a53
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at NotConnectClassesPage.specificationPage.deleteSpec(specificationPage.java:76)
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_DeleteSpecification(Autodesk_SpecificationTest.java:66)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace149462111", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace149462111'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//span[@title=&apos;Delete&apos;]&quot;}
+  (Session info: chrome=157.0.8103.79)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cf6d95e431c1d999fe7f980d7e618a53, findElement {value=//span[@title=&apos;Delete&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63409}, goog:processID: 19320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63409/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cf6d95e431c1d999fe7f980d7e618a53
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at NotConnectClassesPage.specificationPage.deleteSpec(specificationPage.java:76)
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_DeleteSpecification(Autodesk_SpecificationTest.java:66)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>15</td>
+<td>AutodeskClassesTest.Autodesk_SpecificationTest@3116c353</td></tr>
+<tr>
+<td title='AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_AddSpecification()'><b>Autodesk_AddSpecification</b><br>Test class: AutodeskClassesTest.Autodesk_SpecificationTest</td>
+<td><div><pre>java.lang.AssertionError: expected [Specification added successfully] but found [Specification number already exists, try a different number.]
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_AddSpecification(Autodesk_SpecificationTest.java:30)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace74774173", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace74774173'><pre>java.lang.AssertionError: expected [Specification added successfully] but found [Specification number already exists, try a different number.]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1578)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at org.testng.Assert.assertEquals(Assert.java:666)
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_AddSpecification(Autodesk_SpecificationTest.java:30)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>33</td>
+<td>AutodeskClassesTest.Autodesk_SpecificationTest@3116c353</td></tr>
+<tr>
+<td title='AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_EditSpecification()'><b>Autodesk_EditSpecification</b><br>Test class: AutodeskClassesTest.Autodesk_SpecificationTest</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span class=&quot;p-accordion-header-text ng-tns-c297-25 ng-star-inserted&quot;&gt;...&lt;/span&gt; is not clickable at point (249, 159). Other element would receive the click: &lt;div _ngcontent-hjm-c476=&quot;&quot; id=&quot;addCustomSpecificationType&quot; role=&quot;dialog&quot; aria-labelledby=&quot;modal-primary-label&quot; data-keyboard=&quot;false&quot; data-backdrop=&quot;static&quot; class=&quot;modal fade show&quot; style=&quot;padding: 0px; top: 10%; display: block;&quot; aria-modal=&quot;true&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=157.0.8103.79)
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cf6d95e431c1d999fe7f980d7e618a53, clickElement {id=f.0BC2468175122605C6DFC252B7E335BB.d.EF8E7E9753A37E6D82948FF7366A5C8A.e.779}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63409}, goog:processID: 19320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63409/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (cf6d95e431c1d999fe7f980d7e618a53)] -&gt; xpath: //span[.=&apos; Division-01 General Requirements &apos;]]
+Session ID: cf6d95e431c1d999fe7f980d7e618a53
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at NotConnectClassesPage.specificationPage.EditSpecification(specificationPage.java:54)
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_EditSpecification(Autodesk_SpecificationTest.java:45)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace2041457939", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2041457939'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span class=&quot;p-accordion-header-text ng-tns-c297-25 ng-star-inserted&quot;&gt;...&lt;/span&gt; is not clickable at point (249, 159). Other element would receive the click: &lt;div _ngcontent-hjm-c476=&quot;&quot; id=&quot;addCustomSpecificationType&quot; role=&quot;dialog&quot; aria-labelledby=&quot;modal-primary-label&quot; data-keyboard=&quot;false&quot; data-backdrop=&quot;static&quot; class=&quot;modal fade show&quot; style=&quot;padding: 0px; top: 10%; display: block;&quot; aria-modal=&quot;true&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=157.0.8103.79)
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cf6d95e431c1d999fe7f980d7e618a53, clickElement {id=f.0BC2468175122605C6DFC252B7E335BB.d.EF8E7E9753A37E6D82948FF7366A5C8A.e.779}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63409}, goog:processID: 19320, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63409/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (cf6d95e431c1d999fe7f980d7e618a53)] -&gt; xpath: //span[.=&apos; Division-01 General Requirements &apos;]]
+Session ID: cf6d95e431c1d999fe7f980d7e618a53
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at NotConnectClassesPage.specificationPage.EditSpecification(specificationPage.java:54)
+	at AutodeskClassesTest.Autodesk_SpecificationTest.Autodesk_EditSpecification(Autodesk_SpecificationTest.java:45)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>6</td>
+<td>AutodeskClassesTest.Autodesk_SpecificationTest@3116c353</td></tr>
+<tr>
+<td title='NotConnectClassesTest.CloseoutTest.ApproveCloseoutItem()'><b>ApproveCloseoutItem</b><br>Test class: NotConnectClassesTest.CloseoutTest</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.chip.Approved&quot;}
+  (Session info: chrome=157.0.8103.79)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9af75a24a926e124d89c899e0e87ecfd, findElement {value=.chip.Approved, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49277}, goog:processID: 15808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49277/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9af75a24a926e124d89c899e0e87ecfd
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at NotConnectClassesPage.CloseoutPage.getApproveStatus(CloseoutPage.java:177)
+	at NotConnectClassesTest.CloseoutTest.ApproveCloseoutItem(CloseoutTest.java:218)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace225465790", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace225465790'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.chip.Approved&quot;}
+  (Session info: chrome=157.0.8103.79)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9af75a24a926e124d89c899e0e87ecfd, findElement {value=.chip.Approved, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49277}, goog:processID: 15808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49277/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9af75a24a926e124d89c899e0e87ecfd
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at NotConnectClassesPage.CloseoutPage.getApproveStatus(CloseoutPage.java:177)
+	at NotConnectClassesTest.CloseoutTest.ApproveCloseoutItem(CloseoutTest.java:218)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>49</td>
+<td>NotConnectClassesTest.CloseoutTest@2a7ed1f</td></tr>
+<tr>
+<td title='AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_ResumeWarrantyTicket()'><b>Autodesk_ResumeWarrantyTicket</b><br>Test class: AutodeskClassesTest.AutodeskWarrantyTest</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;button _ngcontent-pyl-c545=&quot;&quot; title=&quot;Resume Ticket&quot; class=&quot;btn re-active-btn ng-star-inserted&quot;&gt;...&lt;/button&gt; is not clickable at point (1356, 146). Other element would receive the click: &lt;div _ngcontent-pyl-c545=&quot;&quot; class=&quot;custom-loader&quot; style=&quot;&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=157.0.8103.79)
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b97669d8c4fe21ad849e6bd4271b1ad6, clickElement {id=f.3300175CC6E041313DE5B681B6064D83.d.B06CA32E62B7C123CAB833ADD3F58E9D.e.1801}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62249}, goog:processID: 27356, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62249/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (b97669d8c4fe21ad849e6bd4271b1ad6)] -&gt; xpath: //button[.=&apos;Resume Ticket&apos;]]
+Session ID: b97669d8c4fe21ad849e6bd4271b1ad6
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at AutodeskClassesPage.AutodeskWarrantyPage.ResumeWarranty(AutodeskWarrantyPage.java:402)
+	at AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_ResumeWarrantyTicket(AutodeskWarrantyTest.java:172)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace865183359", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace865183359'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;button _ngcontent-pyl-c545=&quot;&quot; title=&quot;Resume Ticket&quot; class=&quot;btn re-active-btn ng-star-inserted&quot;&gt;...&lt;/button&gt; is not clickable at point (1356, 146). Other element would receive the click: &lt;div _ngcontent-pyl-c545=&quot;&quot; class=&quot;custom-loader&quot; style=&quot;&quot;&gt;...&lt;/div&gt;
+  (Session info: chrome=157.0.8103.79)
+Build info: version: &apos;4.22.0&apos;, revision: &apos;c5f3146703*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b97669d8c4fe21ad849e6bd4271b1ad6, clickElement {id=f.3300175CC6E041313DE5B681B6064D83.d.B06CA32E62B7C123CAB833ADD3F58E9D.e.1801}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 157.0.8103.79, chrome: {chromedriverVersion: 157.0.8103.78 (4b3d0dabb825..., userDataDir: C:\Users\Laptop\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62249}, goog:processID: 27356, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62249/devtoo..., se:cdpVersion: 157.0.8103.79, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (b97669d8c4fe21ad849e6bd4271b1ad6)] -&gt; xpath: //button[.=&apos;Resume Ticket&apos;]]
+Session ID: b97669d8c4fe21ad849e6bd4271b1ad6
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at AutodeskClassesPage.AutodeskWarrantyPage.ResumeWarranty(AutodeskWarrantyPage.java:402)
+	at AutodeskClassesTest.AutodeskWarrantyTest.Autodesk_ResumeWarrantyTicket(AutodeskWarrantyTest.java:172)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>6</td>
+<td>AutodeskClassesTest.AutodeskWarrantyTest@2e32ccc5</td></tr>
 </table><p>
 </body>
 </html>

@@ -16,27 +16,33 @@
 			<class name="CompanyLevelClassesTest.Admin2Test" />			
 			
 			<class name="NotConnectClassesTest.ProjectsTest" />
-			<class name="NotConnectClassesTest.specificationTest" />
-			
+			<class name="NotConnectClassesTest.specificationTest" />			
 			<class name="NotConnectClassesTest.CloseoutTest" />
 			<class name="NotConnectClassesTest.CloseoutSubTypeTest" />
-			<class name="NotConnectClassesTest.DynamicCloseoutTypeTest" />
-			 
-			
+			<class name="NotConnectClassesTest.DynamicCloseoutTypeTest" />			 			
 			<class name="NotConnectClassesTest.AssetsTest" />
 			<class name="NotConnectClassesTest.WarrantyTest" />
 			<class name="NotConnectClassesTest.SettingTest" />
-			<class name="NotConnectClassesTest.PlannerTest" />
+			<class name="NotConnectClassesTest.PlannerTest" />			
+			<class name="NotConnectClassesTest.CustomRoleTest" />
 			
 			<class name="AutodeskClassesTest.AutodeskResyncProjectTest" />
-			<class name="AutodeskClassesTest.AutodeskValidateSyncDataTest" />			
-			<class name="AutodeskClassesTest.AutodeskCloseoutItemTest" />
-			<class name="AutodeskClassesTest.AutodeskWarrantyTest" />			
-			      			
-		
-						
+			<class name="AutodeskClassesTest.AutodeskValidateSyncDataTest" />	
+		    <class name="AutodeskClassesTest.Autodesk_SpecificationTest" />
+			<class name="AutodeskClassesTest.AutodeskCloseoutItemTest" />			
+		    <class name="AutodeskClassesTest.AutodeskCloseoutSubTypeTest" />
+            <class name="AutodeskClassesTest.AutodeskDynamicCloseoutTypeTest" />	
+            <class name="AutodeskClassesTest.AutodeskAssetTest" />	
+			<class name="AutodeskClassesTest.AutodeskWarrantyTest" />
+			<class name="AutodeskClassesTest.AutodeskPlannerTest" />	
+			<class name="AutodeskClassesTest.AutodeskSettingtest" />	
+	    	<class name="AutodeskClassesTest.AutodeskCustomRoleTest" />
 						
 			
+			
+			
+						
+			 
 		</classes>
 	</test>
 </suite>
